@@ -237,6 +237,19 @@ file independence, not concurrency.
   S3/DB/network access, installs, delivery/ADO. Stop baseline/governance/dependency issues without
   widening scope or reducing retained assertions. Depends on T109.
 
+## Phase 15 — CR-007 Batch D: manual e2e evidence audit retirement
+
+> Gate: exact five-path Batch D delta (CR-007) approved by user on 2026-10-27. No further batch approved.
+
+- [ ] T111 [CR-007] [agentics] In soarplus-agentics delete only tools/sre-response-quality/
+  {e2e_evidence_audit.py,tests/test_e2e_evidence_audit.py}; migrate exact role correlation
+  (orchestrator/individual/playbook) and playbook status.message deliverable tests into
+  tests/test_evidence_contract.py; retire only the two tool-exclusive privacy/fail-closed tests;
+  update IMPLEMENTATION-CHECKPOINT.md (Batch D evidence, t077 labelled historical, not edited or
+  deleted) and this file. Baseline offline 443 full / 15 targeted (host+contract+catalog); after
+  expected 443 full. Keep fixtures/production/t077 untouched. No commit/push/ADO/eval/restart.
+  Depends on T110.
+
 ## Implementation strategy
 
 1. **MVP of the feature**: Phases 2, 3, 4, 5 (catalog + history behind the gate).
