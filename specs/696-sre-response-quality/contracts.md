@@ -66,6 +66,11 @@ compatibility: >
   is observed and covered by CR-004; the writer schema itself is unchanged.
 ```
 
+CR-006 Batches A/B/C scope note (each delta approved by user 2026-10-26): retiring Agentics standalone
+rank/report/tracking-reader CLIs and optional manual binary/S3 pilot does not change C-03 wire schema/provider ownership or any C-01/C-02/C-05
+consumer contract. Support for these specific manual tools/pilot is intentionally withdrawn only;
+REST reporting/target selection/persisted distributions and runtime tracking/usage remain. DOCX stays trace-only without binary certification; provenance/native recovery remain unchanged. No data migration or re-indexing.
+
 ## C-04 debug-collection-read-routes (withdrawn)
 
 Not changed by this feature (spec amendment C2, 2026-10-15). Kept as a registry entry so the decision is

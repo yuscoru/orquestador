@@ -1,0 +1,9 @@
+# 696-agentics-52 — temporary baseline-harness repair then approved Batch A
+
+Original user-approved CR006BatchA scope unchanged. Assignment50 completed BLOCKED before product changes; result recorded. This followup authorizes repair ONLY to the temporary /tmp/sre-cleanup-696-50 guard (resource reader delegation), which is validation plumbing, not product behavior/dependencies. Original envelope2026-10-26-agentics-cleanup-batch-a.md remains binding seven-path scope/T108/no delivery/no live actions.
+
+First fix loader resource-reader API delegation without weakening network/DB/LLM restrictions. Synthetic guard checks must show bundled LiteLLM resource reads succeed and real calls remain rejected before socket/DB/provider access. No secret env, no external traffic. Prefer preserving loader protocol semantics over bypassing package or blanket exception. No install/upgrade or product edits for harness repair.
+
+Then rerun identical targeted/full baselines. If clean, execute exact approved seven-path BatchA including preserving shared stats assertions, docs/taskT108 and after suites/collection checks. If real baseline failure or guard cannot be trustworthy report BLOCKED before product deletion, no skipped test/xfail or widened scope. Tool-local collection-error50 not a reason to dilute full-suite requirement.
+
+No extra user decision required for this temporary validation correction inside the already approved task, but no product baseline regression fix authorized. No restart/rearm/invoke/eval/network/DB/product dependency changes, commits/push/ADO. Preserve all unrelated dirty/untracked files and PID72735. Final DONE/BLOCKED52 evidence must separate harness tests/guarded baseline/after outcome, paths and test retirement mapping. spec_tasks[T108],ado_tasknull,deliveryallfalse. No new cleanup batch authorized.

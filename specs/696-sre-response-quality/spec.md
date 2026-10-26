@@ -23,7 +23,8 @@
 
 This directory is keyed by the User Story (`696-sre-response-quality`). The producer side of #696
 (evaluator, persistence in `a2a_tasks.agent_eval_results`) is already specified and implemented in
-`soarplus-agentics/specs/696-sre-response-quality/` and is **not** re-specified here.
+`soarplus-agentics/specs/696-sre-response-quality/` and is **not** re-specified here, except the
+explicit cleanup scope amendment CR-006 below.
 
 This spec covers one increment: **making the persisted evaluations readable by consumers through a
 stable, safe REST contract published by `soarplus-api`.**
@@ -375,11 +376,33 @@ index ownership, treatment of free-text `unavailable_metrics` reasons.
 | Repository | Affected | Role |
 |---|---|---|
 | `soarplus-api` | **yes** | Provider of the contract (owner) |
-| `soarplus-agentics` | no | Provider of the data; unchanged. Source of the document semantics |
+| `soarplus-agentics` | CR-006 Batches A/B/C only | Retire standalone rank/report/tracking-reader and manual binary/S3 pilot; evaluator behavior and document semantics unchanged |
 | `soarplus-frontend-app1` | no (this phase) | Future consumer; must not define shapes |
 | `cassdk` | not verifiable | Future downstream consumer; impact assessment required |
 
+## CR-006 — API-oriented cleanup, Batches A/B/C
+
+> Gate: Batches A, B (eight paths) and C (six paths) separately approved by user on 2026-10-26. No later batch approved.
+
+Retire standalone `rank_targets.py` and `report_eval_results.py`, plus report-only tests, from
+Agentics. Preserve shared percentile assertions in `test_window_stats.py`; update quickstart,
+checkpoint and projected task only. No runtime/config/schema/REST/auth/scoring/accounting behavior
+changes, no other tool retirement. Delta/historical/all-target/recovery/error behavior and open
+T100/T107 remain unchanged. Exact seven-path scope: changes/CR-006.md; implementation task T108.
+Batch B withdraws only standalone track_eval.py reader CLI and its two exclusive reader tests;
+update six operator/tracker docs per CR006/T109. Keep all ten tracking producer tests, runtime
+eval_tracking/usage/heartbeat/privacy/cancellation and contracts unchanged. Previous scope excluded
+all Agentics changes; these narrow exceptions add tool retirement only.
+
+Batch C withdraws only manual S3/OOXML inspection and its12exclusive tests, per CR006/T110.
+API remains trace-only DOCX, not binary file certification;16native construction tests, provenance,
+native recovery, profiles/configs/production templates and FR029b/c obligations remain unchanged.
+Retire prospective binary-pilot integration proposal, preserve dated T093 evidence and all other tasks.
+
 ## Amendments
+
+- **CR-006 Batch A (2026-10-26, APPROVED)** — narrow Agentics scope exception above; no change
+  to previous API/Frontend functional requirements or persisted schema.
 
 - **2026-10-15 (pre-CR protocol)**: C2 withdrawn; FR-011, SC-004, US4 scenario 3 withdrawn (see header note).
 - **CR-004 (2026-10-22, APPROVED)** — replaces the closed status enum

@@ -307,10 +307,37 @@ through them by any authenticated user.
 - `cassdk` impact assessment (`YES` additive / `NO`) recorded in `IMPLEMENTATION-CHECKPOINT.md`.
 - Manual smoke on `dev` with real DocumentDB: **not performable by workers**; reported as a user/ops step.
 
-### 7.2 soarplus-agentics — not affected
+### 7.2 soarplus-agentics — CR-006 Batches A/B/C exceptions
 
-No change. Provider of the data contract. Its documents must not be modified or re-indexed from this
-feature. If the `rationale_available` projection (R-5) proves impossible, the fallback conversation is
+> Gate: delta approved by user on 2026-10-26 (CR-006 Batch A).
+
+Original phase: no Agentics change. CR-006 now withdraws only the standalone rank/report CLI
+capabilities, per exact seven-path list in changes/CR-006.md and T108. First run offline report/stat
+and retained feature/SystemAgent baselines; preserve percentile100/singleton/empty assertions in
+stats tests, delete rank/report and exclusive report tests, update quickstart/checkpoint/task,
+then run retained suites and AST/reference checks. No fixtures/configs/runtime edits, new skips,
+paid evaluations, restarts, commit/push or ADO writes. Existing unrelated dirty files untouched.
+Global T044–T107 are not allocated anew: preserve existing product historical task IDs; new T108
+is allocated globally to avoid collisions without renumbering prior work. No later batch implicit.
+
+Batch B delta separately approved by user on 2026-10-26: withdraw track_eval.py reader only,
+remove its two exclusive test_eval_tracking reader tests/import, update six current operator/tracker
+docs as listed in CR006. T109 follows T108. Baseline full/tracking457/12 expected, after455/10,
+actual counts and exact two-node collection difference required; no new skips/xfails. Reuse
+validated guarded offline harness with corrected tracking selection, no installs. Keep runtime
+producer/ten producer tests byte-identical, no live restart or paid evaluations; existing BatchA
+uncommitted changes preserved. No grants/API/Frontend changes or delivery permission.
+
+Batch C delta separately approved by user on 2026-10-26: withdraw only closed manual
+artifact_inspection/pilot_docx_artifacts pair and exclusive test host; update pilot doc/checkpoint/tasks
+per six-path CR006 list/T110. Baseline455full/28artifact+construction expected, after443full/16construction,
+actual exact12node retirement required, no other omissions. Keep construction absence-import guards,
+trace-only/provenance/recovery/tests/configs/production templates byte-identical. No binary certification
+promise remains, historical T093results preserved. No tests invoking S3/DB/judge/network, no installs,
+restart/commit/ADO; snapshot/preserve A/B (cumulative17distinctapprovedpaths).
+
+Provider of the data contract. Its persisted documents must not be modified or re-indexed by
+this cleanup. If the `rationale_available` projection (R-5) proves impossible, the fallback conversation is
 with the Captain, not an assumption that agentics will change the document.
 
 ### 7.3 soarplus-frontend-app1 — not affected in this phase

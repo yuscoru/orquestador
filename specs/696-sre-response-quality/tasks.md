@@ -185,6 +185,58 @@ file independence, not concurrency.
 - [x] T042 [CR-004] [frontend-engineer] After T041, change Quality status typing to `string|null` and central classification: measured normal; null legacy; judge_unavailable known degraded; invalid_status invalid degraded; every other unknown string generic degraded. Render accessible distinct text/badges, tooltip and chart marker/note/legend while preserving numeric scores, metric-null gaps and legacy behavior. Do not change page/query/drawer/RBAC/endpoints or add dependencies/test framework.
 - [x] T043 [CR-004] [frontend-engineer] Validate T042: type/build and lint at no worse than accepted baseline; use the temporary browser interception/evidence approach with numeric known-degraded, arbitrary future string, invalid sentinel, metric-null unavailable, and legacy status-null fixtures at desktop/narrow viewport. No unknown/sentinel becomes measured/green/zero and the list remains available. If safe read-only local data exists, confirm the two known runs render after T041. Update checkpoint/evidence; no push unless separately authorized. Depends on T042.
 
+## Phase 12 — CR-006 Batch A: standalone leaf-tool retirement
+
+> Gate: delta approved by user on 2026-10-26. Only Batch A authorized, no later cleanup batches.
+> Numbering: existing Agentics historical T044–T107 are preserved, not reused or renumbered;
+> T108 is newly allocated here and projected with this exact ID. No assertion that historical
+> product tasks are completed or waived by this allocation.
+
+- [x] T108 [CR-006] [agentics] In soarplus-agentics, withdraw standalone rank/report CLIs only.
+  Seven allowed paths: delete tools/sre-response-quality/rank_targets.py and
+  report_eval_results.py; first preserve percentile100/singleton/empty shared-stat assertions
+  from tests/test_report_eval_results.py in tests/test_window_stats.py, then delete report-only
+  test host; update specs/696-sre-response-quality/{quickstart.md,IMPLEMENTATION-CHECKPOINT.md,tasks.md}
+  for approved retirement and project T108, retaining historical T065 facts. Baseline offline
+  report/stat and full retained feature/SystemAgent suites before changes; after changes run
+  retained suites, no new skips/xfails, verify collection delta only intentionally retired
+  report assertions, and AST/reference checks show no live imports of removed modules. No
+  producer/config/fixture/schema/judge/recovery/usage changes, no later-tool removals or T100/T107
+  waiver. No paid evals/restarts/commit/push/ADO; preserve unrelated dirty tree. If baseline or
+  hidden-consumer issues block acceptance, report rather than loosen criteria.
+
+## Phase 13 — CR-006 Batch B: manual tracking reader retirement
+
+> Gate: exact eight-path Batch B delta approved by user on 2026-10-26. No further batch authorized.
+
+- [x] T109 [CR-006] [agentics] In soarplus-agentics delete only tools/sre-response-quality/track_eval.py;
+  remove its import and only test_inspection_stale_signal_is_not_a_failure_verdict and
+  test_inspection_exposes_transport_warning_without_raw_secret_or_url from tests/test_eval_tracking.py.
+  Retain all ten producer tests unchanged. Update agents/system-agent/README.md and feature
+  {integration-pilot/TRACKING.md,integration-pilot/OBSERVABILITY-PENDING.md,CLOSURE-PENDING.md,
+  IMPLEMENTATION-CHECKPOINT.md,tasks.md} for reader retirement, preserving historical facts and T108.
+  Baseline guarded offline full/tracking expected457/12; after455/10, exact two named nodes removed,
+  no skips/xfails; static/live-consumer check and unchanged producer/schema/usage/config assertions.
+  Preserve BatchA and unrelated dirty files. No other tooling retirement, runtime changes/restarts,
+  paid eval/DB calls, installs, ADO/commit/push. If baseline/hidden dependencies block, stop, do not
+  shrink retained coverage or broaden paths. Depends on T108.
+
+## Phase 14 — CR-006 Batch C: manual binary/S3 pilot retirement
+
+> Gate: exact six-path Batch C delta approved by user on 2026-10-26. No further batch approved.
+
+- [x] T110 [CR-006] [agentics] In soarplus-agentics delete only tools/sre-response-quality/
+  {artifact_inspection.py,pilot_docx_artifacts.py,tests/test_artifact_inspection.py}; update only
+  feature{docx-artifact-pilot-2026-10-06.md,IMPLEMENTATION-CHECKPOINT.md,tasks.md} for manual pilot
+  retirement and superseded integration proposal, retain dated T093results/T108/T109/open tasks.
+  Baseline guarded offline455full/28artifact+construction expected; after443full/16construction,
+  exactly12exclusive artifact nodes removed, none added/skipped/xfail. Keep16construction tests
+  byte-identical including absent-reader import guards, output/native/usage/schema/configs/fixtures
+  and production DOCX assets untouched. Static importer checks distinguish retained absence guard
+  from live dependency. Preserve A/Bandunrelateddirty files. No runtime edits/restart, paid eval,
+  S3/DB/network access, installs, delivery/ADO. Stop baseline/governance/dependency issues without
+  widening scope or reducing retained assertions. Depends on T109.
+
 ## Implementation strategy
 
 1. **MVP of the feature**: Phases 2, 3, 4, 5 (catalog + history behind the gate).

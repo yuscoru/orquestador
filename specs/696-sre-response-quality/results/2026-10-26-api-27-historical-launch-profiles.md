@@ -1,0 +1,11 @@
+# 696-api-27 — historical local invocation vs current Quality profile
+
+Read-only source/artifact audit by API, HEAD97d806a feature branch, dirty preserved. No startup/restart, grants, HTTP evals or writes.
+
+Historical integrated launcher /root/run_api_local_granted.py21-22 defaults GRANT_USER_ID to same genuine identity verified by api26. Lines39-52 augment get_effective_capabilities in memory with ONLY system_agent.sre_quality_eval; genuine authentication remains. Normal app import54-58 does not bypass normal init/DB writes. Runbook RUNBOOK-local-systemdev-api-frontend.md90-108,314-365 documents real-key+memory-grant API loopback8001;492-508 explicitly invokes base127.0.0.1:8001. This explains how local success can coexist with absent remote permission, but does not prove exact historic request URL or identical key bytes. Later hybrid/remote usage documented, historical remote entitlement not established.
+
+Current launcher /root/run_api_local_ui.py, audited canonical scripts/run_api_local_ui.py: synthetic tokens local-viewer(quality.view),local-admin(admin),local-noaccess(no caps); ephemeral not DB users. Real llm_api_key absent; discovery omitted; normal init bypassed/write guard. PID49358 API8000, no8001. GRANT_USER_ID unset. It is a Quality read-only profile, not invocation profile. Browser session-storage recipe documented in RUNBOOK-local-quality-ui.md263-277,300-304,323-327. Frontend single NEXT_PUBLIC_ENDPOINT cannot simultaneously address Quality8000 and Agents8001 without changes.
+
+Correction: broad inability-to-evaluate claim must be scoped to current verified remote entitlement and current guarded SystemDevAgent. User's historical local calls could succeed through memory-only grant. No second key inherently required.
+
+Recommendation pending user approval: preserve Quality8000/frontend setup; optional separate invocation-capable API8001 with narrowly scoped in-memory grant to genuine verified identity, accepting actual normal-init effects only after review. Do not blindly start old granted launcher: normal startup writes/index/seed/discovery possible. Or authorized owner fixes remote capability/discovery. Neither grants nor integrated API startup/evaluation are currently authorized. No state modified by this analysis.

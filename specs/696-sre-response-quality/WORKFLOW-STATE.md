@@ -3,9 +3,60 @@ feature:
   ado_user_story: 696
   slug: sre-response-quality
 
-phase: CHANGE_PENDING   # CR-004 delivered; CR-005 implemented, catalog commit pending; ADO task for CR-005 not created
+phase: CHANGE_PENDING   # CR-006 A/B/C applied locally/validated; no delivery or later batch authorized
 
-updated: 2026-10-22
+updated: 2026-10-26
+
+cleanup_handoff: CLEANUP-HANDOFF.md  # Read first in new session; future batches unapproved
+cleanup_checkpoint_delivery:
+  authorization: user_approved_scoped_Agentics_and_orchestration_commits_then_new_team_session
+  assignment: {id: 696-agentics-60, envelope: envelopes/2026-10-26-cleanup-commit-checkpoint.md, status: completed}
+  agentics_commit: 8a32d1b1b90fd978cadb3e16a02fc4bddac85982
+  agentics_result: results/2026-10-26-agentics-60-cleanup-commit.md
+  orchestration_checkpoint: included_with_this_state_commit_no_push
+  push: false
+  requested_next_session: 696-cleanup
+  session_switch_status: cancelled_by_user_session_already_created_no_switch
+  recovery: user_requested_resume_commits_after_possible_disk_failure
+  disk_check: root_2.8GB_free_tmp_182GB_free
+  agentics_commit_precheck: HEAD3858b40_exact17approvedpaths_staged_no_cleanup_commit_yet
+
+operational_recovery:
+  authorization: user-approved hybrid startup only, no evaluations
+  envelope: envelopes/2026-10-26-hybrid-startup.md
+  assignments: [696-agentics-41, 696-api-23, 696-frontend-24]
+  status: single_historical_DOCX_eval_trace_review_completed_cleanup_not_authorized
+  runtime_cleanup_review: results/2026-10-26-runtime-cleanup-review.md
+  evaluation_result: results/2026-10-26-api-30-single-docx-eval.md
+  global_POSTs_used: 1
+  global_POSTs_remaining: 0
+  eval_run_id: b8bc5c118c014ed38fe6cdb0a0fc161a
+  eval_task_id: d95741b0-1b9a-4178-b72f-b01998e76dcc
+  trace_review: {id: 696-agentics-48, mode: ANALYZE, status: completed}
+  evaluation_precheck_result: results/2026-10-26-api-28-precheck-no-post.md
+  evaluation_continuation: {id: 696-api-30, envelope: envelopes/2026-10-26-single-docx-actual-dev-request.md, global_POST_budget: 1, previous_POSTs: 0}
+  evaluation_assignment: {id: 696-api-28, envelope: envelopes/2026-10-26-single-docx-traced-eval.md, status: issued_zero_POSTs_at_dispatch}
+  trace_setup: {id: 696-agentics-46, envelope: envelopes/2026-10-26-systemdev-trace-setup.md, status: completed}
+  trace_result: results/2026-10-26-agentics-46-trace-installed.md
+  trace_expires_utc: 2026-10-26T13:20:31.792763Z
+  evaluation_authorization: exactly_one_DEV_API_POST_DOCX_historical_2026-10-26_09to10UTC_sample1_judge_and_persistence_sanitized_review_no_retries_no_cursor_advance
+  systemdev_operational_result: results/2026-10-26-agentics-43-operational-start.md
+  systemdev_enable_assignment: {id: 696-agentics-43, envelope: envelopes/2026-10-26-systemdev-enable-commands.md, status: completed}
+  operator_confirmation: user_verified_DEV_API_path_and_requested_serve_api_authorization_verified
+  systemdev_result: results/2026-10-26-agentics-42-discovery-start.md
+  systemdev_verified: PID72735_temporary_metadata_wrapper_flags_serve_api-authorization-verified_AgentCard200_SystemDevAgent
+  dev_auth_result: results/2026-10-26-api-26-dev-auth.md
+  systemdev_continuation: envelopes/2026-10-26-systemdev-discovery-only.md
+  api_result: results/2026-10-26-api-23-quality-start.md
+  frontend_result: results/2026-10-26-frontend-24-start.md
+  admiral_health_checks: API8000_health200_and_frontend3000_quality200
+  remote_auth_observation: credential_valid_capability_metadata_absent_DEV_implementation_unverified_user_confirms_no_gate
+  agentics_result: results/2026-10-26-agentics-41-runtime-preparation.md
+  agentics_followup: {id: 696-agentics-42, envelope: envelopes/2026-10-26-systemdev-standard-start.md, status: completed_discovery_only}
+  agentics_blockers_to_verify: []
+  functional_evaluation: measured_n1_metrics1_independent_persistence_confirmed_historical_excluded_adk_events_5calls_68272tokens_no_retained_before_cursor_snapshot
+  delivery: {update_ado: false, commit: false, push: false, create_pr: false}
+  restrictions: one_total_evaluation_POST_by696-api-30_after28_zero_attempts; honor_actual_denial_no_retry_bypass_or_other_evaluations; no_restarts_grants_product_edits_or_bespoke_DB_changes
 
 ado_task: 801   # Active, child of US 696
 
@@ -45,6 +96,25 @@ repositories:
 active_blockers: []
 
 open_changes:
+  - id: CR-006
+    status: BATCH_A_B_C_VALIDATED_COMMITTED_AGENTICS_NO_PUSH
+    agentics_commit: 8a32d1b1b90fd978cadb3e16a02fc4bddac85982
+    batch_c_result: results/2026-10-26-agentics-58-cleanup-batch-c.md
+    batch_c_assignment: {id: 696-agentics-58, task: T110, envelope: envelopes/2026-10-26-agentics-cleanup-batch-c.md, status: completed}
+    batch_c_consistency: results/2026-10-26-cr006-batch-c-consistency.md
+    batch_b_result: results/2026-10-26-agentics-55-cleanup-batch-b.md
+    batch_b_assignment: {id: 696-agentics-55, task: T109, envelope: envelopes/2026-10-26-agentics-cleanup-batch-b.md, status: completed}
+    batch_b_consistency: results/2026-10-26-cr006-batch-b-consistency.md
+    result: results/2026-10-26-agentics-52-cleanup-batch-a.md
+    file: changes/CR-006.md
+    issue: issues/ISS-009.md
+    analysis_request: 696-agentics-49
+    consistency_result: results/2026-10-26-cr006-batch-a-consistency.md
+    implementation_authorized: true
+    assignment: {id: 696-agentics-50, task: T108, envelope: envelopes/2026-10-26-agentics-cleanup-batch-a.md, status: blocked_before_product_edits}
+    baseline_block_result: results/2026-10-26-agentics-50-baseline-harness-block.md
+    followup: {id: 696-agentics-52, task: T108, envelope: envelopes/2026-10-26-cleanup-harness-and-batch-a.md, status: completed}
+    delivery: {update_ado: false, commit: true, push: false, create_pr: false}
   - id: CR-004
     status: IMPLEMENTED_PENDING_BROWSER_EVIDENCE
     file: changes/CR-004.md   # open string|null + invalid_status; ADO #829/#830; implementation commits 97d806a/73f8812

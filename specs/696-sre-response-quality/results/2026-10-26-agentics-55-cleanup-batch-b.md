@@ -1,0 +1,11 @@
+# CR-006 Batch B / T109 — applied locally, not committed
+
+Worker DONE55. Deleted only track_eval.py manual reader; removed reader import and two exclusively reader tests from test_eval_tracking.py. Six docs updated: SystemAgent README, feature TRACKING/OBSERVABILITY-PENDING/CLOSURE-PENDING/checkpoint/tasks. T109done,T108preserved, no other task closure. No product producer/schema/config/fixture/import/recovery/judge/usage changes.
+
+Temporary guarded test harness /tmp/sre-cleanup-696-55, existing test venv unchanged (pytest9.0.3/ADK1.27.5/Pydantic2.13.4/Motor3.7.1/LiteLLM1.82.6). Synthetic resource read + network/DB/provider/ADK real-call rejection checks PASS, secret-free/subprocess inherited guards; no installs/real traffic. Baseline targeted12/full457PASS. After targeted10/full455PASS; final-full455PASS after docs. No skip/xfail/collection failure;0blocked attempts in accepted suites. Exactly two named inspection nodes removed,455old nodes retained,none added. Worker byte comparison proves ten producer tests and Store/make_tracker unchanged.
+
+Preserved BatchA byte hashes, including overlapping checkpoint/task prior bytes verified by in-memory reversal of B additions. SevenA +eightB overlap2=>13approved cumulative paths,346insertions/905deletions. Productionpy37->36; testhost retained.4preexisting general tracked changes and all untracked preserved,stagedempty. AST509parseabletrackedpy no static/literal dynamic/patch consumer; preexisting unrelated nuclei syntax issue untouched.
+
+Admiral independently checked cumulative13pathdiffstat, scoped diff--checkPASS and exact test_eval_tracking diff (only reader import+2testblocks). Read baseline12/457 and after10/final455 metadata exit0; not independent rerun. Product HEAD3858b4018949127d6a979bc2115c6b6be4756363 unchanged, feature branch. Runtime72735/wrapper/API49358/frontend47888 unchanged per worker. No restart/rearm/signals/HTTP/eval/DB/permission changes/commit/push/ADO. No runtime rollout or paid evaluation implied.
+
+Durable product checkpoint section130 and taskT109. Reports/snapshot /tmp/sre-cleanup-696-55 ephemeral, metadata only. No new recovery commit, any restore must preserveAandunrelatedchanges. Later batches/delivery require new authorization.
