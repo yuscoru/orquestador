@@ -250,6 +250,21 @@ file independence, not concurrency.
   expected 443 full. Keep fixtures/production/t077 untouched. No commit/push/ADO/eval/restart.
   Depends on T110.
 
+## Phase 16 — CR-008 Batch H: comparability/gate/reference retirement
+
+> Gate: CR-008 approved by user on 2026-10-27 (five confirmations). No restart, evaluation, push, ADO or deploy approved.
+
+- [ ] T112 [CR-008] [agentics] Amend Agentics specs/696-sre-response-quality/spec.md and plan.md (FR-007–009, FR-014–016a, US2, US4 withdrawn from #696; FR-010–012 kept; T100 open with no reuse of gate/is_comparable/significant_change); delete gate.py, sre_eval/fingerprint.py, reexecution_reference.py, their tests, last_window_end/assert_disjoint and significant_change/DEFAULT_Z with their tests; migrate contract assertions; edit reexports and smoke lists per CR-008. Expected about 400 tests (exact count from baseline). Depends on T111.
+
+## Phase 17 — CR-009 Batch E: manual recovery, session context, rescore and fingerprint retirement
+
+> Gate: CR-009 approved by user on 2026-10-27, exact delta. No commit, push, ADO, evaluation or restart approved.
+
+- [x] T113 [CR-009] (done 2026-10-27: 400→358 full PASS, see results/2026-10-27-agentics-68-batch-e-done.md) [agentics] Copy `_author` into native_evidence with unit tests; delete historical_recovery, session_context, rescore_eval, target_fingerprint and their exclusive tests; keep log_eval task_ids branch with a comment; remove FR-028d and 'session_context' from smoke list; label historical scripts. Depends on T112.
+- [x] T107 [CR-006/CR-009] CLOSED AS WITHDRAWN (not completed) by user decision 2026-10-27: re-scoring by fixed IDs is no longer a supported capability; tool retired by CR-009.
+- [x] T063 [CR-009] CLOSED AS WITHDRAWN (not completed) by user decision 2026-10-27: rescore by IDs retired; dependent use case removed.
+- [x] T096 [CR-009] CLOSED AS WITHDRAWN: manual orphan overlay control retired by user decision; native recovery remains.
+
 ## Implementation strategy
 
 1. **MVP of the feature**: Phases 2, 3, 4, 5 (catalog + history behind the gate).
