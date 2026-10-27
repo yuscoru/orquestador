@@ -265,6 +265,12 @@ file independence, not concurrency.
 - [x] T063 [CR-009] CLOSED AS WITHDRAWN (not completed) by user decision 2026-10-27: rescore by IDs retired; dependent use case removed.
 - [x] T096 [CR-009] CLOSED AS WITHDRAWN: manual orphan overlay control retired by user decision; native recovery remains.
 
+## Phase 18 — CR-010 Batch F: launch_eval CLI retirement
+
+> Gate: CR-010 approved by user on 2026-10-27, exact delta. No commit, push, ADO, evaluation or restart approved.
+
+- [x] T114 [CR-010] (done 2026-10-27: 358→336 full PASS, see results/2026-10-27-agentics-71-batch-f-done.md) [agentics] Delete launch_eval.py, test_cli_delta.py, test_eval_cli_ownership.py; remove CLI-only nodes from test_historical_dry_run.py (6) and test_historical_validation.py (2); migrate owned-client validation and write-error API tests; remove 'launch_eval' from smoke list; label CLI docs historical; keep tools_sre_quality dry-run branch unchanged. Depends on T113.
+
 ## Implementation strategy
 
 1. **MVP of the feature**: Phases 2, 3, 4, 5 (catalog + history behind the gate).
