@@ -277,6 +277,12 @@ file independence, not concurrency.
 
 - [x] T115 [CR-011] (done 2026-10-27: 336→335 full PASS, see results/2026-10-27-agentics-74-batch-g-done.md) [agentics] Move compare_control/CONTROLS to tests/dimension_controls_support.py; delete validate_dimension_controls.py and 12 orphan fixtures; remove the CLI-only node; amend FR-028f last sentence; annotate T107 withdrawn in Agentics; update system-agent README. Depends on T114.
 
+## Phase 20 — CR-012 Batch I: structural closure (minimal)
+
+> Gate: CR-012 approved by user on 2026-10-27, exact delta. No commit, push, ADO, evaluation or restart approved.
+
+- [x] T116 [CR-012] (done 2026-10-27: 335→326 full PASS, see results/2026-10-27-agentics-77-batch-i-done.md) [agentics] Delete root __init__.py, unused symbols (METRIC_SAFETY, DELEGATION_TOOL, safe_input_for_call + re-export), unused imports; retire extract_tool_records/tool_calls_from_task (7 nodes) and distinct_measured_cases (2 nodes); update gate comments; label gate docs historical. writer.py untouched. No restart. Expected 326. Depends on T115.
+
 ## Implementation strategy
 
 1. **MVP of the feature**: Phases 2, 3, 4, 5 (catalog + history behind the gate).

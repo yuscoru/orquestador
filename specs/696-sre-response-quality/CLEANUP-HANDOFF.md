@@ -1,6 +1,6 @@
 # Continuidad — limpieza del evaluador API, US696
 
-Actualizado: 2026-10-27, tras el commit del lote G. Leer este documento primero al abrir una nueva sesión de equipo.
+Actualizado: 2026-10-27, tras el commit del lote I. **Limpieza A–I terminada.** Leer este documento primero al abrir una nueva sesión de equipo.
 Es estado de coordinación; no sustituye el checkpoint de implementación de Agentics
 (`/root/soarplus-agentics/specs/696-sre-response-quality/IMPLEMENTATION-CHECKPOINT.md`, §129–§136).
 
@@ -16,8 +16,8 @@ Cambios de juez/modelo/rúbricas/quorum y correcciones funcionales van aparte.
 ## Estado actual (verificado 2026-10-27)
 
 - Rama común `feature/696-sre-response-quality`.
-- **Lotes A, B, C, D, E, F, G y H aplicados y commiteados localmente. Ninguno tiene push.**
-- Suite offline retenida: **335/335** (desde 476 al inicio). Módulos productivos: **24** (desde 39).
+- **Lotes A–I aplicados y commiteados localmente. Ninguno tiene push. La limpieza está terminada.**
+- Suite offline retenida: **326/326** (desde 476 al inicio). Ficheros .py fuera de tests: **23** (desde 39).
   Fixtures de tests: 5 (desde 17).
 - SystemDev reiniciado en modo estándar el 2026-10-27: **PID 192219**, puerto 8080,
   `dev_pod.py --serve --api-authorization-verified`, sin wrapper de traza. Arrancó con el código de
@@ -37,8 +37,9 @@ Cambios de juez/modelo/rúbricas/quorum y correcciones funcionales van aparte.
 | Agentics | `3837949` | Lote H (CR-008 + enmienda 1) |
 | Agentics | `60548de` | Lote E (CR-009) |
 | Agentics | `d84a547` | Lote F (CR-010) |
-| Agentics | `8b6efd7` | Lote G (CR-011), HEAD actual |
-| Orquestación | `e810da0`, `f0b563d`, `219099e`, `afbefc8`, `442c4a7` | Handoff, CR-007 a CR-011, resultados |
+| Agentics | `8b6efd7` | Lote G (CR-011) |
+| Agentics | `0a01b33` | Lote I (CR-012), HEAD actual |
+| Orquestación | `e810da0`, `f0b563d`, `219099e`, `afbefc8`, `442c4a7`, `390b64a` y el commit de cierre del lote I | Handoff, CR-007 a CR-012, resultados |
 
 Push pendiente en ambos repositorios. En este equipo, `git fetch` contra Azure DevOps falla por
 autenticación; el estado del remoto de Agentics no se ha podido confirmar en vivo.
@@ -55,6 +56,7 @@ autenticación; el estado del remoto de Agentics no se ha podido confirmar en vi
 | E | CR-009 / T113 | `historical_recovery` (con `_author` copiado a `native_evidence`), `session_context`, `rescore_eval`, `target_fingerprint` | 400→358 | results/2026-10-27-agentics-68-batch-e-done.md |
 | F | CR-010 / T114 | CLI local `launch_eval` | 358→336 | results/2026-10-27-agentics-71-batch-f-done.md |
 | G | CR-011 / T115 | CLI `validate_dimension_controls` con juez y 12 fixtures huérfanas | 336→335 | results/2026-10-27-agentics-74-batch-g-done.md |
+| I | CR-012 / T116 | `__init__.py` raíz, símbolos e imports sin uso, extractor antiguo y `distinct_measured_cases`; docs del gate etiquetadas | 335→326 | results/2026-10-27-agentics-77-batch-i-done.md |
 
 ### Decisiones de producto registradas
 
@@ -79,12 +81,11 @@ autenticación; el estado del remoto de Agentics no se ha podido confirmar en vi
 
 ## Pendiente
 
-### I — cierre estructural (opcional, sin analizar)
+### Limpieza
 
-Candidatos: `__init__.py` raíz vacío, imports sin uso, documentación actual, utilidades comunes y
-separación de `log_eval`. No podar perfiles, overrides, contratos, fixtures ni migraciones por no
-verse en una traza. Mover o paquetizar módulos exige compatibilidad, tests de importación y un
-despliegue aprobado.
+Ningún lote pendiente. Una reorganización estructural (partir `log_eval.py`, renombrar
+`extract_evalset_from_mongo.py`, paquetizar) se descartó en CR-012 por riesgo; sería un CR nuevo.
+`sre_eval/writer.py` conserva las factorías `from_mongo_uri`/`from_task_store` por decisión del usuario.
 
 ### Fuera de la limpieza
 
@@ -125,5 +126,5 @@ ya existe. No usar `/new` individual ni `--force` sin permiso.
 
 Mensaje de arranque recomendado:
 > Retomamos la limpieza US696. Lee specs/696-sre-response-quality/CLEANUP-HANDOFF.md y
-> WORKFLOW-STATE.md. Lotes A–H commiteados en Agentics (HEAD 8b6efd7), sin push. Verifica Git y
+> WORKFLOW-STATE.md. Lotes A–I commiteados en Agentics (HEAD 0a01b33), sin push. Verifica Git y
 > runtime; no borrados, evaluaciones ni reinicios sin aprobación.
