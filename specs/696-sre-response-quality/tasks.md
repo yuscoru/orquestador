@@ -271,6 +271,12 @@ file independence, not concurrency.
 
 - [x] T114 [CR-010] (done 2026-10-27: 358→336 full PASS, see results/2026-10-27-agentics-71-batch-f-done.md) [agentics] Delete launch_eval.py, test_cli_delta.py, test_eval_cli_ownership.py; remove CLI-only nodes from test_historical_dry_run.py (6) and test_historical_validation.py (2); migrate owned-client validation and write-error API tests; remove 'launch_eval' from smoke list; label CLI docs historical; keep tools_sre_quality dry-run branch unchanged. Depends on T113.
 
+## Phase 19 — CR-011 Batch G: judge-backed dimension control CLI retirement
+
+> Gate: CR-011 approved by user on 2026-10-27, exact delta. No commit, push, ADO, evaluation, judge call or restart approved.
+
+- [x] T115 [CR-011] (done 2026-10-27: 336→335 full PASS, see results/2026-10-27-agentics-74-batch-g-done.md) [agentics] Move compare_control/CONTROLS to tests/dimension_controls_support.py; delete validate_dimension_controls.py and 12 orphan fixtures; remove the CLI-only node; amend FR-028f last sentence; annotate T107 withdrawn in Agentics; update system-agent README. Depends on T114.
+
 ## Implementation strategy
 
 1. **MVP of the feature**: Phases 2, 3, 4, 5 (catalog + history behind the gate).
