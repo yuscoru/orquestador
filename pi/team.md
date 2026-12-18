@@ -47,13 +47,14 @@ reply arrives later as a new message, and success only means "handed to the hub"
 - Your conversation is the team's current Pi session; the `admiral` switches it for everyone
   (`{{ORCH}}/pi/team.sh session`). Do not use `/new` or `/resume` in your own session: a restart
   returns to the team session anyway.
-- Durable state lives in Git, not in this conversation. Feature artifacts live in
-  `{{ORCH}}/specs/<US>-<slug>/`; protocols in `{{ORCH}}/protocols/`.
+- Durable state lives in Git, not in this conversation. The team's workflow is in
+  `{{ORCH}}/protocols/flujo-equipo.md`; its artifacts live in `{{ORCH}}/specs/`.
 - Each repository is governed by its own `AGENTS.md` and constitution. They outrank this file.
   They never widen what an `ASSIGN` authorizes: if a repository rule says "always do X" and the
   assignment withholds X (commit, push, Azure DevOps update), follow the more restrictive one.
-- Same branch name in every repository of a feature: `feature/<US>-<slug>`
-  (`{{ORCH}}/protocols/feature-branching.md`).
+- The branch is named in the assignment and follows `{{ORCH}}/protocols/flujo-equipo.md`, section
+  4.7: `main` unless the user says otherwise, the same name in every repository that takes part, and
+  the worker creates it when it receives the assignment.
 - Write scope: `admiral` writes only in `{{ORCH}}`; a worker only in its own repository.
   You may read any `/root/soarplus-*` repository.
 - Every command is self-contained: absolute paths and `git -C <repo>`. Prove the repository
@@ -63,6 +64,7 @@ reply arrives later as a new message, and success only means "handed to the hub"
 - Commit, push, PR, Azure DevOps updates and deploy happen only if the assignment authorizes them.
   Merging, force-pushing, deploying and destructive operations always need the user's explicit
   go-ahead in the executing role's own session, never relayed by another agent.
-- Pi has no `/speckit.*` commands or Azure DevOps tools by default. Use `.agents/skills/speckit-*`
-  where the repository has them. If a capability is missing, report it instead of improvising.
+- The team does not use Spec Kit (`/speckit.*`). Azure DevOps tools exist only where a skill
+  provides them (for example `ado-work-items`). If a capability is missing, report it instead of
+  improvising.
 

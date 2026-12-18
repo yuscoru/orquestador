@@ -58,8 +58,10 @@ protocols/worker-registry.md
 | Estado de una feature | `specs/<US>-<slug>/` |
 | Configuración portable de roles | `pi/team-config/` |
 
-`pi/team-config/` contiene templates/documentación. Pi no los carga directamente: el launcher
-genera la configuración efectiva a partir de `pi/team.md`, `pi/roles/` y el repositorio del rol.
+`pi/team-config/` contiene templates de `settings` y `trust`. Pi no los carga directamente: el launcher
+genera la configuración efectiva a partir de `pi/team.md`, `pi/roles/`, `pi/modelos.conf` y el
+repositorio del rol, y copia a cada repo su `AGENTS.md` desde `pi/repo-agents/<repo>/`. Las
+instrucciones de rol no se duplican en `team-config`.
 
 ## Prerrequisitos del host
 

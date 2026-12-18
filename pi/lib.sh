@@ -36,3 +36,23 @@ all_roles() {
   echo admiral
   registry_workers
 }
+
+# role_model_json <role>: JSON fragment (leading comma) with defaultProvider, defaultModel and
+# defaultThinkingLevel for the role, or nothing when the role has no entry. Precedence:
+# SOARPLUS_MODEL_<ROLE>="provider/model[:thinking]", then pi/modelos.conf.
+role_model_json() {
+  local role="$1" var spec thinking provider model
+  var="SOARPLUS_MODEL_$(printf '%s' "$role" | tr '[:lower:]-' '[:upper:]_')"
+  spec="${!var:-}"
+  if [[ -z "$spec" ]]; then
+    spec="$(awk -v r="$role" '$1 !~ /^#/ && $1 == r { print $2 ":" $3; exit }' "$ORCH/pi/modelos.conf" 2>/dev/null)"
+  fi
+  [[ -n "$spec" && "$spec" != ":" ]] || return 0
+  thinking="${spec##*:}"; [[ "$spec" == *:* ]] || thinking=""
+  spec="${spec%:*}"; [[ -n "$thinking" ]] || spec="${spec}"
+  [[ "$spec" == */* ]] || die "model spec for '$role' must be provider/model: '$spec'"
+  provider="${spec%%/*}"; model="${spec#*/}"
+  printf ', "defaultProvider": "%s", "defaultModel": "%s"' "$provider" "$model"
+  [[ -n "$thinking" ]] && printf ', "defaultThinkingLevel": "%s"' "$thinking"
+  return 0
+}

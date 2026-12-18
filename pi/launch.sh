@@ -35,11 +35,12 @@ mkdir -p "$AGENT_DIR"
 
 # One login for the whole team: log in once with plain `pi`, then every role reuses it.
 [[ -e "$HOME/.pi/agent/auth.json" ]] && ln -sfn "$HOME/.pi/agent/auth.json" "$AGENT_DIR/auth.json"
+MODEL_JSON="$(role_model_json "$ROLE")"
 if [[ -d "$REPO_PATH/.github/skills" ]]; then
   # Repo-provided Pi skills (e.g. feature-delivery): Pi does not scan .github/skills by itself.
-  printf '{ "packages": ["%s"], "skills": ["%s"] }\n' "$PI_LINK_PKG" "$REPO_PATH/.github/skills" > "$AGENT_DIR/settings.json"
+  printf '{ "packages": ["%s"], "skills": ["%s"], "editorPaddingX": 1, "showHardwareCursor": true%s }\n' "$PI_LINK_PKG" "$REPO_PATH/.github/skills" "$MODEL_JSON" > "$AGENT_DIR/settings.json"
 else
-  printf '{ "packages": ["%s"] }\n' "$PI_LINK_PKG" > "$AGENT_DIR/settings.json"
+  printf '{ "packages": ["%s"], "editorPaddingX": 1, "showHardwareCursor": true%s }\n' "$PI_LINK_PKG" "$MODEL_JSON" > "$AGENT_DIR/settings.json"
 fi
 
 cat "$ORCH/pi/team.md" "$ORCH/pi/roles/$KIND.md" \
@@ -47,8 +48,26 @@ cat "$ORCH/pi/team.md" "$ORCH/pi/roles/$KIND.md" \
         -e "s|{{REPO}}|$REPO|g" -e "s|{{REPO_PATH}}|$REPO_PATH|g" \
   > "$AGENT_DIR/AGENTS.md"
 
+# Repo-level AGENTS.md: single source in the orchestration (pi/repo-agents/<repo>/AGENTS.md),
+# copied into the worker's repository at launch. The previous copy is kept in the role directory.
+if [[ "$KIND" == worker ]]; then
+  SRC="$ORCH/pi/repo-agents/$REPO/AGENTS.md"
+  [[ -f "$SRC" ]] || die "missing repo AGENTS.md: $SRC"
+  if [[ -f "$REPO_PATH/AGENTS.md" ]] && ! cmp -s "$SRC" "$REPO_PATH/AGENTS.md"; then
+    cp "$REPO_PATH/AGENTS.md" "$AGENT_DIR/AGENTS-repo-previo.md"
+  fi
+  cp "$SRC" "$REPO_PATH/AGENTS.md"
+fi
+
 export PI_CODING_AGENT_DIR="$AGENT_DIR" SOARPLUS_ROLE="$ROLE" SOARPLUS_ORCH="$ORCH"
 cd "$REPO_PATH"
 # The session is the team's current one (pi/team.sh session), created on first use, resumed after.
 LABEL="$(team_session)"
-exec pi --link-name "$ROLE@$GROUP" --name "$ROLE ($LABEL)" --session-id "$LABEL-$ROLE" "$@"
+# Pi 1.4 defaults to fullscreen, whose alternate-screen rendering and selection can be
+# corrupted by some tmux/VS Code terminals. The team uses terminal-owned scrollback by default.
+TUI_MODE="${SOARPLUS_PI_TUI_MODE:-regular}"
+PI_THEME="${SOARPLUS_PI_THEME:-team-no-background}"
+THEME_FILE="$ORCH/pi/themes/team-no-background.json"
+# Avoid VS Code/tmux glyph corruption observed with Pi 1.4's 24-bit ANSI output.
+export PI_TRUE_COLOR="${SOARPLUS_PI_TRUE_COLOR:-0}"
+exec pi --tui-mode "$TUI_MODE" --theme "$THEME_FILE" --use-theme "$PI_THEME" --link-name "$ROLE@$GROUP" --name "$ROLE ($LABEL)" --session-id "$LABEL-$ROLE" "$@"

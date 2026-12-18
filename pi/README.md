@@ -4,8 +4,8 @@ Un equipo de agentes [Pi](https://pi.dev) que se coordinan en tiempo real por
 [pi-link](https://pi.dev/packages/pi-link), sin Docker: cada rol es una sesión de Pi en una ventana
 de tmux, dentro de este mismo pod. Parte de la idea de [ucpdh23/team](https://github.com/ucpdh23/team).
 
-Es independiente de la orquestación de Copilot (`.github/agents/`, `protocols/task-envelope.md`...),
-que sigue intacta.
+El flujo de trabajo del equipo está en `protocols/flujo-equipo.md`. La orquestación heredada de Copilot
+(`.github/agents/`) y los protocolos antiguos (`protocols/archivo/`) ya no forman parte del flujo.
 
 ## Roles
 
@@ -137,9 +137,6 @@ Los mensajes de pi-link quedan guardados dentro de la sesión.
 
 ## Pendiente
 
-- Spec Kit para Pi: el repo solo tiene la integración de Copilot (`specify integration install pi`
-  existe, pero `pi` y `copilot` no son compatibles a la vez). Hasta entonces el `admiral` no puede
-  ejecutar `/speckit.*`.
 - Herramientas de Azure DevOps para los agentes: son de VS Code.
 - Aviso al humano cuando el `admiral` espera una decisión (idea de la extensión `notify-human` del
   repo de referencia).

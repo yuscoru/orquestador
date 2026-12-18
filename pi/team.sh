@@ -167,6 +167,8 @@ attach_role() {
   has_window "$1" || die "role '$1' is not running; run: pi/team.sh start $1"
   tmux has-session -t "=$view" 2>/dev/null || tmux new-session -d -t "$S" -s "$view"
   tmux select-window -t "=$view:$1"
+  # Pi already renders its own footer; tmux's default green status bar adds visual noise.
+  tmux set-option -t "$view" status off
   exec tmux attach -t "=$view"
 }
 

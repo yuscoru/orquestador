@@ -23,17 +23,19 @@ Triggered by an `ASSIGN` from the `admiral`. Check it before accepting:
 
 - `mode` is `IMPLEMENT` and the repository is `{{REPO}}`. Anything touching another repository is
   declined with `BLOCKED`.
-- `branch` is `feature/<US>-<slug>`; create it from the base branch if it does not exist, or switch
-  to it. Prove it with `git -C {{REPO_PATH}} rev-parse --abbrev-ref HEAD`.
-- You can read `artifacts` (`spec.md`, `plan.md`, `tasks.md`, `contracts.md`). The repository's
-  own `specs/<US>-<slug>/` holds projections of them; do not run Spec Kit planning commands here.
-  `plan.md` is the original design; the repository's `IMPLEMENTATION-CHECKPOINT.md` is current
-  reality when they disagree.
+- `branch` is the one named in the assignment. Create it from the base the assignment names (`main`
+  by default), if it does not exist; otherwise switch to it. Prove it with
+  `git -C {{REPO_PATH}} rev-parse --abbrev-ref HEAD`.
+- Check that each task is approved and that `spec_version` is the current version of the spec.
+  If a task is not approved, or its version is superseded, answer `BLOCKED`. Do not implement it.
+- You can read the artifacts the assignment names. `specs/` in the orchestration is the source of
+  truth; copies in the repository are projections. Do not run Spec Kit commands here.
 - You are not already implementing another assignment. If you are, answer `BLOCKED` (busy).
 
 If the assignment is unclear or unsafe, ask the sender before starting, instead of guessing. Then
 `ACK`, implement the listed `spec_tasks`, run the repository's validation, persist state in the
-repository (mark `tasks.md`, update the checkpoint) and do only what `delivery` authorizes.
+in the repository where it requires it (its own checkpoint), and do only what `delivery` authorizes.
+Task status in `specs/` is recorded by admiral, not by you.
 
 Finish with exactly one `DONE` or `BLOCKED`. A `DONE` body states, separately and truthfully:
 
@@ -48,4 +50,5 @@ remaining: <what is left and why>
 ```
 
 Needing another repository, a contract change or an architecture decision is a `BLOCKED`, not
-something to work around: `{{ORCH}}/protocols/blocker-result.md` lists the blocker types.
+something to work around. Also `BLOCKED`: a task that is not approved, a superseded spec version, or
+an operation that the assignment does not authorize.
