@@ -1,0 +1,58 @@
+# ANSWER253 — Gast missing, normal legacy config extension; exactTaskB safely checked
+
+Fullsafeanswer savedbeforedecision, receiptUTC2026-11-10T18:31:12Z.
+
+## Verified TaskB versus exact cause
+
+ExactTask67037db2-e53a-4469-aa71-70c78db39a18existsina2a_tasks.tasksbysource-provenkeyid(installedtask_store.py158–172). Safestatusprojection: statecompleted/timestamp2026-11-10T18:08:12.485109Z/metadata.agentdev-jcorujo-agent. SeparateexactfieldreadofoperationalfinalfailureJSON, source-provenSystemAgentformat, validatedONLYknown3fieldshapeinboundedmemory:statusfailure/error_typeValueError/reason_codesystem_agent_sre_builtin_exception. Norawtext/bodyretained/emitted. A2Atransportcompletedwhilebuiltinfailed; noservicecrashimplied.
+
+Strictcanonicalagent_logsquery groundedbyeval_tracking.runner_identity37–41/emitdoc154–170(task_idB/logger=sre_quality.tracking/version1), exactTaskB+logger+version/safeprojection/limit20/maxTimeMS5000:0matchingstructuredtrackingrecords. Nobroadcontext/date/session/ordinarymessage/tracebackscan. Judgecallcount/costNOTESTABLISHED,NOT0. NoselectedsourceTask/session/Event/businesspayloadread.
+
+ExactinternalValueErrorpredicateremainsNOTuniquelyproved:genericerrordeliberatelydropsexceptionmessage;noallowedpersistedselectorpathinTaskmetadataestablished,sowholehistory/state/extensionsNOTqueried. UserreportsGastselection;DBdoesn'tprovewirevalue/shape. UnknownGastDETERMINISTICsourcepathIFrequestwaslegacy eval_targets:[gast-agent];evidencestronglyconsistent,butgenericValueErrorcouldbeanothervalidationfailure.
+
+Mongomethod/protection:directexistingdriverONLY/inheritedURI+TLSmemory/no values/connectFalse/5sconnect-selection-socket/maxquerytime/retryReadsFalse/retryWritesFalse,find-onlytaskmetadata/tracking/registry/exactfailurefield. NoTaskStore/runner/get_session/index/writes/keyfile/HTTP/SDK/judgeimport. Clientclosed. No querybeyondspecifiedID/correlation/exactregistry.
+
+## Source validation/translation
+
+- Currenttargets.json2.6.0/7182bytes/18entries/17enabled/gastEXACTmatches0,equalsf42/SHA857128d0acc24627ff575fdb9bda09abdd5b780b5a2f05c10434465d3d6644e7.
+- configuration/targets.py10–23 loadsONLYenabledentries/defaultsagent+generic;26 EVAL_TARGETS=load_targets()atimport.
+- command/runner.py296 uses targetsorEVAL_TARGETS;297eval_targets;307–312 demandsnonemptyuniqueLISTOFSTRINGS/subsetactivecanonicaltargets, elseValueError("eval_targets must be a nonempty unique list of active targets"). MissingGastmakes["gast-agent"]failhere.
+- started/cutoff318–319/env325–328/writer-index342+/tracker367–376/SDKlaterAFTERvalidation. THATbranchprecedestracking,consistent0structuredlogs;notproofTaskBcouldn'tfailelsewhere/nojudgecost.
+- SystemAgentagent.py72–89 builtinbypassesnormalLLM/catches83–87/returnsuserandDBfailureJSONwithtype(exc).__name__, no detailedValueErrcause. sre_usage_eventsbridgedrains/errorsnormally,noretry.
+- Installedrunnerstatussave221byid/metadataagent-app-user-lineage-start, nopersistedselectorpathproved. Incomingextensions/sessionstateoutsidereadscopeNOTqueried.
+
+ImportantLEGACYwire: eval_targets=["gast-agent"], NOTtypednativeobjects/GastAgentlogicalalias/newselectors. Evenafterentry,[{target_type:agent,target:gast-agent}]fails312. No API/CLI/nativecompatfix proposed.
+
+## Identity/type/profile
+
+Exactregistrylookup real_name==gast-agent ORname==gast-agent/projectionpublicidentity/limit2:ONErow{name:GastAgent,real_name:gast-agent}. No type/appfieldreturned/nomodel-config-auth-endpointbodyread. Exactcandidateuniqueness,notglobalcasefoldaudit.
+
+LocalpublicAST:
+- agents/gast-agent/agent_card.py8 AgentCard.nameGastAgent.
+- agent.py21 MetadataAwareLlmAgent(LlmAgent);350instancenameGastAgent;nosequential/loop/orchestratorconstructorobservedidentityscan.
+- __main__.py8 app_name=basename(dirname(__file__))=>gast-agent,11run_agent(root_agent,card,app_name);installedrunner831 storesapp_nameinmetadata.agent. Supportsagenttargetlabelnotplaybookroot.
+- eval_profiles/generic.jsonprofilegeneric/version2.8.0/5rubrics/samequality+halluIDs;profiles.py120–132base+exactoverride;overrides/gast-agent.jsonABSENT. Existinggenericindividualconventionappropriate,nonewprofile/specialscorer/judge/model/criteria/min_sampleoverride. Notruntimecapture/model/activity/evidence-completenessproof(nonequeried).
+
+## Proposed delta, NOTwritten
+
+ONLYtargets.json add {target:gast-agent,target_type:agent,profile:generic,enabled:true}. Optionalshortnoteexplicituser2026-11-10extension/commonexistingprofile/noactivity-evidence-readinessclaim. No newprofile/override/metrics/allowall/aliasguess/model/invocation.
+
+Proposemanifestversion2.7.0/18→19entries/17→18enabled; preserveall18oldentries/contentandmetadataexceptexplicitversion/newnote. Versionnotruntimeparsed. HistoryNOTuniform:0144105/c74548f/0bfe007bumped2.2→2.3→2.4→2.5; latest3858b40/docx4e545afaddedWITHOUTbumping2.6.0.2.7.0clearproposedminorconvention,notfalselymandatory.
+
+Futureofflinevalidation:stdlibJSON/schema/uniqueexactenabledidentity/old18unchanged+onlyGastnew;actualAST-extractedload_targetsoncontrolledmanifestprovesenabledagent/generic;profile/overrideresolutionunchanged. Unknownnames/listshape/duplicatevalidationnotweakened. No SDK/judges/Gastexecution;typedprofilevalidationonlyifseparatelyguardedscope, no need genericprofileedit.
+
+## Restart/protection/spec
+
+Long-lived8080PID1222580/start76601552importedconfigduringstartup/preflight;EVAL_TARGETS26andrunnerimports cache oldlist. EditingJSONwon'trefreshit; needONEgracefulONLY8080restart/sameapprovedvenv/pilot/twoflags/config/keymemory/bootstrap/cardoriginchecks withACTUALNEWown-Agenticsrestartgate+separateassignment. Old251ONEstartconsumed252,notpermanentrestartpermission. Front3000/8000preserve; USERrelaunch eval/teamNOautoinvoke/checkGastpopulation/model.
+
+C09runtimeprofiledoesNOTbindtargets.json,pinsinstalledrunner/profile/loader. Normalexplicitcuratedlegacyconfigurationextension,NOTunknown-validationbug/newnativearchitecture/metrics/APIpermissions. Existingselection_criteriaallowsone-by-oneextension; activity/evidenceviabilityunknown/noqualitypassfromentry.
+
+Literalpreservationclause MUSTupdate: globalFR-O01line439 existing104legacyunchanged andCR017/C09records104baseline. NewexplicitGastdelta mustdeclare103OTHERlegacyfiles=f42+ONEauthorizedtargets.jsonnewconfigbaseline/hash; no modifyingimmutable236/stash/no continuingALL104f42claimafteredit. Narrowconfig/protectionbaselineexceptionneededinassignment/artifacts;noC01–C08shape/judgecontractchange. PausedFR-N10retirementhistorical,notpermissionreactivatenativecode.
+
+## Closeout
+
+FreshHEADf42/indexempty/ONLYtrackedREADMEdirty, currenttargets7182f42unchanged. All3servicePID/listener/start identitiesstillUPsame(8080/1222580,3000/18572,8000/16661). Nofiles/helpers/projection/code/config/Git/pkg/service/signal/API/model/eval/HTTPchange/Gastinvoke/userretry. DriveremittedonlystandardpublicDocumentDBsupportwarning,noURI/credentials/errorbody. TaskBerrorclassverified,exactpredicate/countertotalsNOTestablished. Nextscopedconfigexception+offlinevalidation/actualown-sessionrestartgate+assignment/USERrelaunchDEVAPI, no automaticteam eval.
+
+## Admiral receipt judgment
+
+Source/configidentityprofileproposal supports narrowGastgenericentry;A2Acompletednotbuiltinmeasurement,exactValueErrorcausenotuniquelyproved/judgecostunknown. Recordtriageconfigurationworkingasdesigned ratherthanproductdefect. BecauseapprovedFR-O01literalbaselinewouldchange, draftCR018exacttargetsbaselineexception/version2.7.0/entry+offlinevalidation+separategatedONLY8080restart forUSERdeltagatebeforewrites. No implementation/model/restart authority from253analysis.

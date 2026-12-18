@@ -1,0 +1,9 @@
+# USER requests recovery frontend3000 — read-only preflight / own-role gate pending
+
+UTC2026-11-11T11:48:52Z. User exact: **«si por favor recupera el frontal en el 3000»** afterSRErestart263complete/APIUP/frontendASFOUNDdown. Scope desired: start existingfrontend3000only, preserveSRE8080/API8000/currentreadonlymonitorprofile/source/config/packages. No frontendcodefix/packageinstall/cachedeletion/realAuth/agentinvoke/model/evaluation authorized by request.
+
+Actualadmiralreadonlyat11:48:52Z:port3000NOlistener,API8000PID16661/SRE8080PID2133570UP. Root94%/603Mavailable/tmp179Gfree; avoidinstalls/rootcachegrowth. Workerfrontconnectedidle146h/link_listall4connected; no stackrole/sessionrestartneeded. HistoricaloldfrontendPID18572gone/causeunknown/ISS034open; notproofNext/deps/sourcebug.
+
+NextASK696-frontend-264ANALYZE existingownrepo/source/npm lifecycle/Nodeanddependencies/.nextcachemetadata/safeprofileendpoint8000/startrecipe/knownstartupsideeffects BEFOREanyoperation. ActuallocalUSERfrontendrolequestionforONEstartwithnormalcompilation/runtimecache+privateopslog/anonymouslocalGET only onceconcretereproduciblerecipeestablished; no stopotherprocess/cleanup/install/code/envfileedits. Config .env bodies/cookies/keys/privatehistoriesnotread; safeexplicitpublicNEXT_PUBLIC_ENDPOINT8000 overridepreferabletoreadingcredentials. ExistingSREwhoiskey/callagentenvNOTfrontendinputs/read.
+
+Ifread-onlypreflightestablishesstartablewithoutchanges, frontendpresentsconciseFULLquestiontoHUMANinOWNsession, thenreportsactualdirectlocalreplyandWAITsNEW265boundedstartupassignment. Admiralsessionrequestisnotrelayeddestructive/operationalgoahead. No dependencyinstallation or .nextunlink/clear/rebuild/symlinkreplacement silentlyauthorized, not a featureCR/sourcechange. USERservicegoalall3UPrestored onlyafteractualfrontendPID/HTTPreadinessandbackendunchangedproof; untilthenno all3UPclaim. No newmodel/Task/DEVAPI/DBoperatorquery fromrecovery.

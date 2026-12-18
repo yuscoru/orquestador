@@ -1,0 +1,19 @@
+# Independent acceptance254 — T145 Gast configuration/OFFLINE ONLY
+
+Decision: ACCEPT exactCR018T145configurationdelta andofflinevalidation. T146NOTdone, currentservicecacheOLD, NO Gastreadiness/USERrelaunchnotice yet. All3servicesUP/samePID1222580/18572/16661 byfreshindependentmetadata.
+
+Readcomplete129lineRESULT/actualtargets.diff/realASTtest_targets.py/guardrunner/auditor andinventory/protection/log/node evidence. No tests/product/SDK/runner/pilot/currentguard/key/DB/HTTP/service executionbyadmiral.
+
+## Independently verified
+
+- Exactoneexistingproductionfiletargets.json7506B/SHA7a9c2514d863a072d3bc2e13a48eee3efe190dbebf0b1fb8a938b5a8343c6952/version2.7.0/new19total18enabled/exactGastagent-generic-enabled-approvednote. Allold18objects/order/content+allmetadataexceptversionunchanged. ReverseONLYliteralappend+versionreconstructs EXACTold7182B/SHA857128d0…formatincluded. Modeunchanged/minimaldiff. Generic2.8/5rubrics/hash/noGastoverrideunchanged, no newprofile/model/rubric/judge/min_sample/API/codechange.
+- Actualpureload_targets+exactspecs-selectorblockAST used (nottoyvalidator/SDKmodule), boundedcontrolledmanifest tests. SemanticRED1assertmissingGastadmission afteractualoldValueError,notsetup;green1;FULL26PASS0error/skip/xfail/deselection/guarddenials/initialrednode retained;finalfull26PASS0.164s. Readfulltestsource andallactualstageJSON/node/log identities, testsourcecoverscachedassignment/defaultALL18/newGast/Jira/playbook/directedselection+strictunknown/scalar/empty/duplicate/typednative/logicalalias/disabled/mixed/numeric/case/space/tuple. Sourcevalidator unchanged.
+- AllnewPython definitions docstrings/inmemorysyntax checked;private2540700/files0600/sourcehashinventorymatch. ProductionPython untouched. Runtime270/core4/package30/publicmetadata5/loader7/C09profile/pilot/helper/tests unchanged, all103OTHERlegacyrawbytes/modes=f42/new13nativeadditionsabsent/stash5dab7…/sealed236143/allclosedhistoryhashmetadata preserved. LIVE252startup.logmodeownerinodeONLY/appendallowed, no bodyread/hash/copy/mtimefreeze. HEADf42/indexempty/onlytrackedREADME+authorizedtargetsM/rootREADME29bcc25… intact.
+
+## State / next operation
+
+CurrentliveSystemDev1222580/start76601552stillUP/oldcached18manifest17enabled. Fileupdated!=EVAL_TARGETS refreshed; actualASTimportassignmentfixture proves cachebehavior/sourcefreshloadneeded. No actualGast/model/eval/TaskB/DEVAPI/DB retry/sourcepopulation calls. HistoricalTaskBexactcause/costnotnewlyproven.
+
+Nowrequest255actualown-AgenticsnewONLY8080restartwindowusergate: ONEgracefulstopcurrentrevalidatedPID/interruptionaccepted→ONEsamegoodvenv/pilot/twoflags/documentedconfig/keyRAM/normalMongoindexeffects→PID/localcard/profile+15origins/newmanifesthash/freshloadsourceevidence, front3000/API8000unchanged. Waitdirectlocalreply/reportandseparate256T146assignment. No automaticstop/start/keyread fromthisacceptance/old251gate. UserwillretryONLYafterexplicitactualfreshreadinessnotice.
+
+Keepconfignewbaseline103OTHERf42+authorized7506Bhashversion; doNOTreapplyold104f42freezeinrestartcontroller orrewriteold252proofs. No newverifier/profile/packagechanges oractualGastselectorprobe triggeringjudge. NativeCR01415/16PAUSED/T135open/ISS027laterfunctionalphase; no ordinarycommit/push/ADO/PR/deploy.

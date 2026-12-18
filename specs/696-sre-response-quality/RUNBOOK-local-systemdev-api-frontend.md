@@ -1,6 +1,20 @@
 # Runbook — SystemDevAgent + API local + frontend en el pod
 
-Fecha: 2026-10-21. Procedimiento para el piloto DEV de US 696, no para desplegar Kubernetes.
+> **ESTADO VIGENTE tras265 (2026-11-11):LOS TRES ARRIBA. Frontend3000/listener2202941(childCLI2202927)/rootHTTP200;API8000/16661 ySystemDev8080/2133570 mismosprocesosintactos.** Front265Node22/Next16dev+existingTMPcache/APIpublic8000,sin install/cacheclear/codechanges/eval/login. Aceptación results/2026-11-11-admiral-frontend-265-acceptance.md/ISS034disponibilidadresuelta,causaviejaunknown. **Root84%1.7Glibres13:30:29Z:USERmanual30cacheZIP/trazasoldborrados~1.28GiB/noTMP/currentlogsconservados/all3mismosPIDsindependiente. ISS035resueltoevento/results/2026-11-11-user-vscode-cleanup-accepted.md,noautoclean/futurospermisos/retentionfix.** USER8062B/hash ec61…/config2.7.0/23targets22enabled recargado por nuevaexec+loaderconocido,103OTROSf42/270runtime/C09 intactos,sin edición deconfig/paquetes/modelos. Opaqueotroagent.envABSENTEpreservado/notrestored/read/hashed; originalOWN261windowconsumidoONEstop+ONEstart263,262frozen0acciones. Aceptación [results/2026-11-11-admiral-263-restart-acceptance.md](results/2026-11-11-admiral-263-restart-acceptance.md). USERpuedeprobarporAPI DEV, nuevas4viabilidad/calidadnoverificadas. Estado actual [LOCAL-SERVICES.md](LOCAL-SERVICES.md); cualquierrecetadeabajoeshistoria/procedimiento,NOautorizaciónparareiniciar/recuperarfrontend/evaluarautomáticamente.
+
+> **HISTORIAL VERIFICADO tras252 (2026-11-10): LOS TRES SERVICIOS ARRIBA.** SystemDev8080/PID1222580 responde cardLOCALHTTP200;frontend3000/PID18572 ymonitoringAPI8000/PID16661 originalesintactos.104legacy=f42/native111preservadoenstash5dab7…;270paquetesinstaladossinmodificar. CR017verificadorlocal/78pruebas+arranque252/orígenes15módulosaceptados; cierre [results/2026-11-10-admiral-252-startup-acceptance.md](results/2026-11-10-admiral-252-startup-acceptance.md). **NO evaluaciones ejecutadas ni funcionalidad completa del legacy certificada**; ISS027/validación posteriorpendientes. [LOCAL-SERVICES.md](LOCAL-SERVICES.md) es la referencia actual; notas previasDOWN y recetas8001 son históricas, no órdenes de reiniciar/cambiar perfiles. Dejar los3servicioscorriendo; sin siguientesaccionesautomáticas.
+
+Fecha base: 2026-10-21. Nota de entorno actualizada2026-11-05 (ISS-018/CR-014). Procedimiento para piloto DEV, no despliegue Kubernetes.
+
+> Estado CR-014 al2026-11-06: Agentics entregó implementación local/122tests offline y83retiros, revisión independiente T135 en curso (ISS019), no aceptación ni prueba real aún. No arrancar SystemDevAgent/invoke sin autorización operativa posterior. User autorizó completar dependencias en el venv EXISTENTE `/tmp/sre-system-dev-venv`, no recrearlo ni arrancar servicios. Setup/validación se documentan abajo por evidencia; instalar paquetes no demuestra que el producto esté terminado. API/CLI/Quality/runner no se modifican.
+
+## Estado local confirmado por el usuario — 2026-11-10
+
+Referencia vigente: [LOCAL-SERVICES.md](LOCAL-SERVICES.md). El usuario identificó originalmente SystemDev26738/8080; ese proceso se paró en242, fue sustituido por1222580en252 y ahora por **1369007/start77397212** en256, tras permiso directo propioAgentics/asignaciónacotada para cargar el altaGastaprobadaCR018. No repetir acciones históricas. Frontal18572/3000 ymonitoringAPI16661/8000 no se reiniciaron. Arranque actual: venvexistente `/tmp/sre-system-dev-venv`, script `specs/696-sre-response-quality/integration-pilot/dev_pod.py --serve --api-authorization-verified`, configuraciónpública scan1000/sample5 documentada, clave únicamente enmemoria desdeorigenconfirmado sin editarlo. Modo0644delorigen sigue como riesgoISS025, no0600/rotación declarada. Verificadoracepta perfil exacto USERaprobado local/noVCSclaim, nofalse096;paquetescacheslegacyintactos.
+
+PID/puerto/start/cwd/exe yorígenes fuente/cache reales15módulos fueron comprobados antes de aceptar disponibilidad, cardLOCALHTTP200. Cardlocal no equivale a prueba del invoke/autorización/discoveryDEV ni scoring/persistencia/contabilidad. Historiacompletaenresultados237–252/WORKFLOW-STATE; no repetir esa secuencia. NO reiniciar/cambiar3000/8000, NO cambiar8000por8001, NOevaluaciónautomática. Futurosstop/restart/destructivos requieren permiso explícito en la sesión ejecutora y nuevaasignación, no este documento. El logprivado252puede crecer con el proceso vivo; no volcarlo ni tratarlo como snapshot inmutable.
+
+Fuente verificada por lectura, no ejecución: `run_api_local_monitoring.py` prohíbe invoke/cancel/escrituras y bloquea writes Mongo/discovery. Este perfil sirve para observar monitoring/Quality, no para lanzar evaluaciones reales. El usuario confirma después que las evaluaciones se lanzarán contra la API existente de DEV, donde está accesible SystemDevAgent publicado desde el pod. Flujo elegido: API DEV -> SystemDev8080; visualización local frontend3000 -> monitoring8000. No desactivar guardas ni cambiar este perfil; URL/auth/selector/alcance y permiso de llamadas reales se concretarán después de recuperar/reiniciar el evaluator. Las secciones de8001/granted que siguen describen OTRO perfil histórico, no una orden para alterar el stack actual. NativeCR014/015/016 pausados; objetivo recuperar legacyf42 y validarlo antes de replantear.
 
 ## 0. Elegir perfil antes de arrancar
 
@@ -65,8 +79,7 @@ node --version
 npm --version
 ```
 
-El entorno `agents/callagent-orchestrator/.venv` debe conservarse: proporciona ADK 1.27.5,
-Motor/Pydantic y dependencias evaluation al venv temporal mediante `.pth`.
+Conservar `agents/callagent-orchestrator/.venv`: el venv temporal puede heredar paquetes mediante `.pth`. Eso NO acredita el extra de evaluación completo. El2026-11-05, el SDK/conversor1.27.5 estaban disponibles pero el registro nativo falló por pandas ausente (ISS-018); verificar la clausura real de `google-adk[eval]` y los imports de evaluación, no solo versión ADK.
 
 Comprobar puertos antes de empezar:
 
@@ -204,11 +217,77 @@ else
 fi
 ```
 
-El commit no declara un extra `eval`; no añadir `[eval]`. ADK evaluation ya está disponible mediante
-el `.pth` al venv compatible de callagent. No instalar runner editable desde HEAD, no usar `main` y
-no crear una ref temporal en el repositorio persistente.
+El extra `[eval]` corresponde a **`google-adk[eval]==1.27.5`**, ya declarado por SystemAgent, NO a `soarplus-runner[eval]` (este commit de runner no lo declara). El `.pth` por sí solo NO garantiza que existan pandas ni el resto de dependencias de evaluación. No instalar runner editable desde HEAD, usar main, recrear este venv para añadir una dependencia o crear refs en el repositorio persistente.
 
-Validar metadata/imports:
+### 4.1 Evaluación nativa: instalación APLICADA y verificada — ISS-018 (2026-11-05)
+
+Ruta real: `/tmp/sre-system-dev-venv` (no `-dev-env`). Se completó ESTE entorno existente, sin recrearlo ni cambiar global Python/CallAgent. Versiones: Python3.12.11/uv0.9.13; ADK1.27.5, runner0.1.2 y LiteLLM1.82.5 conservados. Ausencia de bin/pytest no significa ausencia del módulo en herramientas existentes.
+
+**Problema y pin necesario:** el registro nativo no importaba por pandas ausente. Instalar el extra completo con plataforma1.165.1 pedía LiteLLM>=1.83.7,<1.86.0, incompatible con runner==LiteLLM1.82.5. No actualizar LiteLLM/runner para sortearlo. User autorizó SOLO cambiar plataforma a1.148.1 y añadir16 dependencias. ADK extra eval pertenece a google-adk, no runner.
+
+**Estado REAL verificado en228:** install exit0;270distribuciones EXACTAS a pines aprobados,253otras versiones originales intactas. Un cambio existente: google-cloud-aiplatform1.165.1→1.148.1. Nuevas16: absl-py2.5.1,defusedxml0.7.1,gepa0.1.4,google-cloud-iam2.24.0,joblib1.6.0,narwhals2.28.0,nltk3.10.4,numpy2.5.4,pandas2.2.3,pytz2026.6,rouge-score0.1.2,ruamel-yaml0.19.1,scikit-learn1.9.1,scipy1.18.1,tabulate0.10.0,threadpoolctl3.8.0. rouge-score se construyó desde fuente pública; NO se descargaron modelos/datos. Cuatro hashes de módulos core intactos; `uv pip check` exit0/270compatibles y registro REAL importado bajo guardas con ambos metrics presentes. Esto resuelve ENTORNO, no implementación/pruebas del producto.
+
+#### Pines y receta repetible
+
+Pines270, solo nombres/versiones: [constraints-approved.txt](results/2026-11-05-eval-compat-plan/constraints-approved.txt). Usar este archivo del repositorio de orquestación; NO depender de que sobreviva la copia local ignorada bajo Agentics/offline-validation. Documento/pines siguen sin commit por autorización actual: deberán entregarse en Git cuando se autorice para sobrevivir a recreación completa del pod.
+
+El bloque siguiente normaliza con variables el comando realmente ejecutado;228 usó copia idéntica de PINS bajo su carpeta de evidencia. Para una nueva reconstrucción, preparar primero el entorno base de sección4, conservar runner/SDK, y usar scratch propio con HOME vacío (sin .netrc/config/proxy/keys). No limpiar ni reutilizar un HOME ajeno.
+
+```bash
+PY=/tmp/sre-system-dev-venv/bin/python
+UV=/usr/local/bin/uv
+PINS=/root/soarplus-dev-orchestration/specs/696-sre-response-quality/results/2026-11-05-eval-compat-plan/constraints-approved.txt
+WORK=/root/soarplus-agentics/specs/696-sre-response-quality/offline-validation/environment228
+mkdir -p "$WORK/home" "$WORK/tmp"
+test -f "$PINS"
+
+run_uv() {
+  env -i PATH=/usr/local/bin:/usr/bin:/bin \
+    HOME="$WORK/home" TMPDIR="$WORK/tmp" "$UV" "$@"
+}
+
+# Revisar ANTES: base254 dio16adiciones+unreemplazo aprobado; entorno ya listo debe dar0cambios.
+# Un pod nuevo puede tener distinto baseline: NO asumir conteo ni aceptar upgrades colaterales.
+run_uv pip install --python "$PY" --no-config --no-cache --no-python-downloads \
+  --keyring-provider disabled --default-index https://pypi.org/simple --link-mode copy \
+  --constraints "$PINS" --dry-run \
+  'google-adk[eval]==1.27.5' 'google-cloud-aiplatform[evaluation]==1.148.1' 'pandas==2.2.3'
+
+# Ejecutado en228 SOLO tras comprobar plan exacto y autorización:
+run_uv pip install --python "$PY" --no-config --no-cache --no-python-downloads \
+  --keyring-provider disabled --default-index https://pypi.org/simple --link-mode copy \
+  --constraints "$PINS" \
+  'google-adk[eval]==1.27.5' 'google-cloud-aiplatform[evaluation]==1.148.1' 'pandas==2.2.3'
+
+run_uv pip check --python "$PY" --no-config --no-cache --no-python-downloads
+```
+
+No --upgrade/--reinstall/SDK patches, nueva versión de runner, pip freeze/direct_url o salida de secretos. Index público sin credenciales; ninguna llamada a API/DB/jueces/modelos/servicios. Revalidar snapshot de nombres/versiones contra PINS y hashes de core; el conteo por sí solo no basta. Reproducción del bloque completo desde pod vacío NO fue ejecutada en228: se completó el entorno existente; no confundir esos hechos.
+
+#### Readiness nativo sin ejecutar evaluación
+
+Probe reproducible equivalente al guardado en228, mediante harness de tests de Agentics: guardas de red/DB/modelos/dotenv antes de imports, Python -I -S -B, sin site/.pth automático. Solo importa registro/config y comprueba catálogo, NO genera con evaluadores ni modelos.
+
+```bash
+HARNESS=/root/soarplus-agentics/agents/system-agent/tests/offline_runner.py
+env -i PATH=/usr/local/bin:/usr/bin:/bin HOME="$WORK/home" TMPDIR="$WORK/tmp" \
+  "$PY" -I -S -B "$HARNESS" --child '
+from google.adk.evaluation.metric_evaluator_registry import DEFAULT_METRIC_EVALUATOR_REGISTRY
+from google.adk.evaluation.eval_config import EvalConfig, get_eval_metrics_from_config
+catalog = DEFAULT_METRIC_EVALUATOR_REGISTRY.get_registered_metrics()
+ids = {entry.metric_name for entry in catalog}
+assert {"rubric_based_final_response_quality_v1", "hallucinations_v1"} <= ids
+print("REAL_NATIVE_REGISTRY_READY two_required_metrics_registered", len(catalog))
+'
+```
+
+Salida REAL guardada en228/exit0: `REAL_NATIVE_REGISTRY_READY two_required_metrics_registered 9` (warning experimental esperada). Source/evidencia: [ANSWER228](results/2026-11-05-agentics-228-environment-ready.md), y Agentics `specs/696-sre-response-quality/offline-validation/environment228/{RESULT.md,install.txt,after-versions.json,check-after.txt,registry-readiness.txt}`. Admiral además comparó metadatos270exactos y hashes runner/registro sin importar SDK.
+
+**No arrancar SystemDevAgent todavía:** al2026-11-06 DONE228 informa122tests offline/83retiros y código local completo; T135 revisa compatibilidad/criterios (ISS019) antes de aceptar. Esto NO es evaluación real/despliegue ni permite servicios/DB/modelos; necesitan autorización posterior. Registro listo y90subset previos no son esas pruebas nuevas ni se reescribe su evidencia.
+
+La receta runner096ac69 de2026-10-21 es HISTÓRICA, no prueba origen del paquete instalado hoy (hash/version verificados, no commit de origen). No reinstalar runner para resolver dependencias.
+
+Validación HISTÓRICA del runner/imports del piloto2026-10-21 (no reejecutada ni certificada como procedencia actual por228):
 
 ```bash
 HASH=096ac69f2a9d20621f608c610d5f7b192cc15285

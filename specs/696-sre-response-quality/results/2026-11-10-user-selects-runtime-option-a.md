@@ -1,0 +1,7 @@
+# User selects optionA — review current runtime before verifier-policy approval
+
+UTC2026-11-10T14:34:17Z. Exact user: «ok cogemos A» after presented recommendation to retain current270/runtime, review actual installed runner, and propose exact content reference instead of falsely asserting096VCSorigin.
+
+Decision: chooseA, NOTB/historicalruntime downgrade. Authorizes proceeding with READONLY review/preparation of candidate exactmanifest/reference policy. The concrete package/resource manifest and verifier change have not yet been reviewed/approved; no automatic edit/attestation acceptance/relaunch from this choice. Existing actual own-Agentics servicewindow/stash gates remain reported but do not grant changing startup-reference policy/code or package contents; next approval covers exact delta after evidence.
+
+NextASK244modeANALYZE: full current package/resources/metadata/membership/hash inventory, relevant source-difference review, bytecode/path/import caveats and explicit proposed failclosed validation policy/testing scope. No installedrunner/SDK/metadata/270env/pkg changes, no pilot/verifier/helper/resultwrites/tests/imports/models/network/Git/service actions. NativefeatureCR014/15/16coding stays paused, legacy104f42/stash5dab7…preserved,8080DOWN/3000and8000UP lastconfirmed. Returnevidence and exact smallest proposed edit scope; then present user concrete policy/manifest+validation delta for approval. Sourcehash attest ≠ correctness/compatibility/buildprovenance; noVCSclaim manufactured.

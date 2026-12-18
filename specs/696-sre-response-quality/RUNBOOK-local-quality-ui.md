@@ -145,6 +145,52 @@ curl -s -o /dev/null -w '%{http_code}\n' -H 'Authorization: Bearer local-viewer'
 curl -s -o /dev/null -w '%{http_code}\n' -H 'Authorization: Bearer local-admin' "$B/quality/targets"     # 200
 ```
 
+### 3.2 Alternativa: API read-only de monitorización sin UI
+
+Para inspecciones puntuales de Quality sin levantar el frontend puede usarse el launcher alternativo:
+
+```bash
+cd /root/soarplus-dev-orchestration
+
+for name in API_DB_HOST API_DB_USER API_DB_PASS; do
+  printenv "$name" >/dev/null || { echo "Falta $name" >&2; exit 1; }
+done
+
+python3 scripts/run_api_local_monitoring.py
+```
+
+Este perfil cubre consultas técnicas read-only sobre DocumentDB cuando no se necesita la sesión
+sintética completa de la UI. Escucha únicamente en `127.0.0.1:8000` y usa:
+
+```text
+Bearer: local-monitor-admin
+x-api-key: local-monitor-api-key
+```
+
+Ejemplos de verificación:
+
+```bash
+curl -fsS http://127.0.0.1:8000/health
+curl -fsS -H 'Authorization: Bearer local-monitor-admin' \\
+  http://127.0.0.1:8000/quality/metrics
+curl -fsS -H 'Authorization: Bearer local-monitor-admin' \\
+  -H 'x-api-key: local-monitor-api-key' \\
+  http://127.0.0.1:8000/quality/targets
+```
+
+El launcher bloquea escrituras PyMongo, omite el discovery en background y asigna solo la capacidad
+sintética `quality.view`. No debe usarse para `invoke`, evaluaciones ni operaciones de agentes. Este
+perfil no sustituye al launcher UI de la sección 3: sus identidades y tokens son distintos, y no
+sirve para probar el frontend.
+
+Verificar siempre el proceso y el listener:
+
+```bash
+ss -ltnp | grep ':8000'
+```
+
+Para detenerlo, usar únicamente el PID del launcher verificado; no matar procesos por nombre.
+
 ## 4. Levantar el frontend contra la API local
 
 El pod define normalmente `NEXT_PUBLIC_ENDPOINT` con la API desplegada de test. Ejecutar

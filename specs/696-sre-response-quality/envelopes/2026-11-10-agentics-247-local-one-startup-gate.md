@@ -1,0 +1,13 @@
+# ASK696-agentics-247 — direct local USER ONEstartup question, no operations
+
+mode: ANALYZE / COORDINATION ONLY. No tools/writes/commands/startup/key reads.245+246closed, FIXISS028/T143 OFFLINE independentlyACCEPTED at results/2026-11-10-admiral-246-fix-t143-acceptance.md. CR017exactpolicyapproved/implemented, no more verifierplanning needed. T144nextattempt needs actualUSERpermission in EXECUTINGAgenticsOWNsession and separateassignment248.
+
+Please present THIS concise full-scope question to the HUMAN in YOUR OWN session, ordinary local reply/final, NOT merely a linkanswer toadmiral:
+
+«El verificador CR017 ya está corregido y sus76pruebas offline pasan; admiral ha aceptado la revisión. ¿Autorizas UN arranque de SystemDevAgent en8080 con ese verificador, el lanzador y venv actuales y la configuración documentada? Se cargará solo en memoria la clave del origen que confirmaste (`agents/whois-agent/.env`), sin mostrarla ni modificar el archivo. El arranque puede conectar Mongo y asegurar sus índices; después solo comprobaremos proceso/puerto/card pública local y origen de módulos. No se tocarán frontal3000/API8000, paquetes ni código, y no se ejecutarán evaluaciones/modelos. Puedes responder aquí “Sí, autorizo ese arranque”.»
+
+Context ifneeded: exact existingvenv `/tmp/sre-system-dev-venv`,cwdrootAgentics/namedintegration-pilot/dev_pod.py flags --serve --api-authorization-verified, approvedlocalprofile7482df2f6036…, runbookrestartlimits1000/5/inheritedMongo-base/CA, keysourceuserconfirmed0644unchanged/nochmod. One launch only, no stop ofother/unknownprocess, no retries/pkg/configfix/guardbypass. Publiclocalcard check not actualDEVAPIevaluation.8080currentlyDOWN; targetfinalall3up. Sourcelegacy104/stash5dab7…preserved.
+
+This quotedquestion is YOURproposaltohuman, NOT userapproval. No permission relayed fromadmiral, no implicitextraattemptfromhistorical238/242window. PresentquestionthenWAIT actualnewlocalhumanreply. NoACK/command/ordinarytools needed. OnceactualUSERdirectlocalreplyarrives, report it and exactrestrictions in NEWASK696-admiral-247 (or nextunusedid), thenWAIT NEWboundedIMPLEMENT248/T144 beforeanyaction. Ifuserchanges/declines scope, reportexactdecision,no broaden. No longblock-copy requiredfromuser.
+
+No product/helper/test/code/hash/metadata/env/key/.env/procenv/argv/log/API/HTTP/DB/provider/package/Git/servicewrite/signal/start/eval/network operations from247coordination. No rerunverifier/probe tocelebratepass. Keep236237239242245246immutable/profile/source/envprotected; nativeCR014/15/16codingPAUSED/T135open/ISS027laterfunctionalvalidation. No additionalanalysisplanuntilactualoperationalfactrequiresit.

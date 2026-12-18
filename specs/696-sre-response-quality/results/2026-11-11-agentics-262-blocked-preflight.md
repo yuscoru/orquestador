@@ -1,0 +1,32 @@
+# BLOCKED262 — no service action; opaque env absence assumption and separatefrontenddown
+
+ReceiptUTC2026-11-11T10:47:32Z; fullsafe operationalreport savedbeforejudgment.
+
+```text
+[BLOCKED id=696-agentics-262]
+status: BLOCKED BEFORE DOWNTIME / SIGTERM0,Popen0,cardGET0,controllerexit2/childexitNOTAPPLICABLE(null,nochild). No retry/fix/unknownstop/source/configchanges. USER8062ec61manifestunchangedvalid23_22,8080stilloldcacheNOTreloaded.
+
+ACTUALpreflightblocked2026-11-11T10:39:53Z: codeunexpected_startup_operation_failure. OriginalcontrollergenericcatchdidNOTcapturespecificexceptionclass; noPREFLIGHT_PASSED/PROTECTION-BEFORE/log/PID output/keybootstrap/SDK/guard runtime occurred. MyNEWcontrolleroverstrictassumption: protections()unconditionallylstat()OTHERUSERcallagent.envandrequiresregularfile. FollowupSTATNOWconfirmsagents/callagent-orchestrator/.envABSENT/FileNotFoundError,safeGitmetadataD(notM);README/targetsM/indexempty. Source+matchingearlierGitchecks explainthisearlydeterministicguardfailure. ThisisourNEWoperationalhelperincorrectassumptionaboutopaqueUSERstate, NOTlegacyengine/USERtargetJSONfault. No need/authoritytorestore/recreate/sourceUSERdeletedsecretfile—PRESERVEABSENCE/tombstone. NEVERread/hash/diff/export/source/revertbody. No controllerretrytodiscoverclass orprivateerrorbody; failedhelperfrozen.
+
+SEPARATECRITICALavailabilitydrift independentREADONLYss+/proc2026-11-11T10:42:42.153589Z:
+8080UP/1369007/start77397212/cwdrootrepo/exepython3.12 unchanged; no signal sent.
+8000UP/16661/start13344945/APIcwd/exepython3.12 unchanged.
+3000NOTLISTENING; oldfrontendPID18572ABSENT/FileNotFoundError. NOall3UPclaim. Our262didNOserviceops;exactwhen/whyfrontenddisappearedUNKNOWN. CurrentfrontstatecontradictsearlierUPbaseline. Evenfixedtombstonehandlingneedsprotectedfrontendbaseline reconciled. Frontendstart/recoveryoutsideONLY8080scope: no action attempted.
+
+USERmanifeststill8062B/version2.7.0/23total22enabled/SHAec61df9b9c12a6fa8d71abdd06f500fe16b538703a9ccfccb05f64e1e3d6f40d. No rewrite/type/profile/versionfix/restore. HEADf42/stash5dab7…/indexempty/dirtyMREADME+Dcallagent.env+Mtargets metadata preserved; no unscopedGitdiff(body), onlyname-status. NewenvassumptionneedstombstoneawarefixNEWscope, NOTrequestusertorestorecredentialfile. Full103/runtime270/profile/seals/closedverificationdidNOTcomplete:UNCONFIRMEDthisattempt/notfalsePASS. ExistingprotectedfilesNOTmodifiedby262. Old256logLIVE/mayappend/unread/unhashed/statmtimeNOTfrozen.
+
+written ONLY NEW0700 .recovery/user-target-restart-262/0600: documentedrestart_once.py(inmemorycompile/all15defsdocstringsPASS),STATE/RESULT.json,POST-FAILURE-METADATA.json,RESULT.md,ACTIVE-CODE-CHECKPOINT.md,FINAL-INVENTORY.json. No startup.log/childPID becausepreflightdidnotreachoutputprep/stop. Earliermetadatafollowuplstatfailedbeforecapture; finalsafePOSTMETADATAcomplete/classonly/no keyvalues.
+spec_tasks[]/runtimeOPERATIONonly/no globalfeaturehistory rewritten; commit/push/ADO/PR/deploynotrequested/notdone.
+NOkeybootstrap/.envbody/envdump/argv/SDK/runner/agent/pilot/evaluator/judgeimports/actualguard/probe/HTTP/DB/operatorquery/model/eval/Gast/newagentinvoke/replay/resume/cancel/retry/cleanup/pkg/Git/ref/index/stashactions;onlystdlibfile/metadata/approvedsourcechecks andNEWprivateevidencewrites. ActualOWN261gatepresentbutno servicewindowactionperformed.
+Neededcoordinatorreconcileactualopaqueenvabsence/missingfrontendseparateowner/scope, thenNEWboundedoperationauthority+correctmetadatahelperifdesired. DoNOTrestoreUSERenv/overridefrontcriterion/forcekill/unknownstop/alternatevenv/pkg-config-guardfix/stashapply/retry262.8080+8000UP;3000down/unknowncause;new4NOTyetloaded. NativecodingPAUSED/T135OPEN/ISS027laterfunctionalphase;STOPafterterminal/noautoactions.
+```
+
+## Independentreadonlyfollow-up / PLANreconciliation
+
+At2026-11-11T10:47:32Z actualssshows8080/1369007and8000/16661UPsamePIDs/start/cwd/exe;3000nolisten/18572absent. Root93%/770Mfree/tmp179G. Usermanifestvalid8062/ec61/23_22unchanged; Gitname-statusMREADME,Dcallagent.env,Mtargets/indexempty. OtherenvSTATexistsFalse, no bodyread/hash; confirmedapprovedkeySOURCEexists/rootregular0644bySTATONLY(no keyread). No SIGTERM/Popen/model/sourcechangesbyadmiral.
+
+Currentabsence isobservedstate, NOTproofUSERintentionallydeletedit/cause. No credentialfile restoration/regularfile-presence requirement needed for unrelatedopaqueUSERwork. Newmetadatahelpermustpreserve eitherexistentopaqueSTATorABSENTtombstone. Rootfailurecontrollergenericcatchhadn'trecordedclass; sourceunconditionallstat+actualFileNotFoundError explainsdeterministicearlyfailure, not proofgenericcatchcapturedclassretroactively.
+
+FrontendissueISS034isindependentobservedpre-operationdrift/causeunknown/no teamserviceaction262. UserauthorizesONLY8080andNOTtouch3000; preserve frontend ASFOUND DOWNwithoutstart/recovery. ReconcileNEXToperationbaselineexplicitly: desiredSRErestartsuccess+APIpreserved, frontendDOWNremainsseparateoverallstackgap; no ALL3UPclaim. Not productcontractchange/permissiontoignorecauseorfixfront.
+
+262terminalCLOSED/frozen. New263operationmayfulfilloriginalACTUALown261ONEwindowONLYbecause zeroSIGTERM/Popen/card/keybootstrap, permissionunrevoked/exactcurrentPID/configunchanged; executorchecksactualLOCALpermission/counts. Notanextraactualserviceattempt/permissionbyrelay; iflocaluserwithdrawn/newscopeactualchanged, stop. No freshgenericapprovalneededforcorrectingourunrelatedmetadataassumptions. Newcontroller/privateworkspaceONLY, source/pilot/helper/config/pkguntouched. No unassigned262retry/frontendoperation/cleanup, no othersecretread.

@@ -1,0 +1,10 @@
+# User points to evaluation runbook — read completely, duplicate path clarification
+
+User exact:
+> para la preparacion, mira esta runbook, ahí viene explicado con levantar SystemDevAgent /root/soarplus-dev-orchestration/specs/696-sre-response-quality/RUNBOOK-evaluation-execution-modes.md ademas hay otro que dice los modos de ejecucion de la evaluación llamando a la api en el entorno de dev /root/soarplus-dev-orchestration/specs/696-sre-response-quality/RUNBOOK-evaluation-execution-modes.md
+
+Read the entire251line named file. Both supplied paths are IDENTICAL. Verified contents describe DEV API invoke/poll payloads and modes: checkpointdelta, persistenthistoricalvalidation, internalhistoricaldryrun, exacttaskIDs plus historical actual examples/result references/payloadtrace path. They do NOT contain a SystemDev startup command or current environment/bootstrap-source provisioning recipe. No keys/values obtained and no requests/scripts executed.
+
+Named file supports already agreed future execution route DEVAPI -> published SystemDevAgent; it does not close ISS024currentstartup-source gap. Do not treat historical result IDs/dry-run examples as fresh authorization/readiness. Related directed-task-selection result read; it documents older implementation/testing, not bootstrap. CLEANUP-HANDOFF historicalOct27/PID192219/code lazyimports likewise not currentNov3PID26738 recipe. No trace log/private env/pilot bodies opened.
+
+Safe filename listing of feature-root runbooks shows only RUNBOOK-local-quality-ui.md, RUNBOOK-local-systemdev-api-frontend.md and RUNBOOK-evaluation-execution-modes.md. The systemdev/api/frontend runbook's relevant startup sections had already been examined; command established, current config-source not established. Ask user for the different preparation runbook path intended, because duplicate supplied path covers API execution only. No new blanketapproval or secret values requested. Both actual own-role gates remain valid;241notassigned, all operations remain paused/no changes.

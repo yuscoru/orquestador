@@ -1,0 +1,11 @@
+# Review of228 phase1 readiness — accepted, NOT product completion
+
+Date2026-11-05. Exact worker readiness preserved in 2026-11-05-agentics-228-environment-ready.md before judgment. This is progress within SAME228 assignment, not terminal DONE.
+
+Admiral independent checks actually ran: stdlib importlib.metadata.distributions with explicit target site path under -I -S -B, compare every Name/Version to approved constraints270; EXACT equality. Two file hashes independently match protected originals: runner.py80b077… and ADK metric registry2be0f9f… . No SDK import/evaluator/model/DB/network by that check. Source evidence RESULT.md/registry-readiness.txt read; actual stdout marker confirms worker real registry import/catalog9 with both required metrics, no exception. Worker reports uv pip check exit0/270compatible and4 core hashes unchanged; other2 hashes not independently rerun by admiral, not falsely implied.
+
+Accepted phase1 environment readiness: one AIP1.165.1→1.148.1,16new exact pins including pandas2.2.3,253other original versions unchanged, ADK/runner/LiteLLM preserved. ISS018 dependency blocker RESOLVED_ON_EVIDENCE for current environment. No model/DB/service/public auth calls claimed; package source downloads/install explicitly authorized and reported.
+
+User-requested runbook updated section4.1 with actual install/check flags/versions, stable orchestration constraints reference, normalized reproduction commands, equivalent guarded registry probe and REAL expected output. Historical failed227/base-runner recipe distinguished, no whole-empty-pod replay/provenance claim. Constraints/runbook local files not committed (no authorization), stated clearly. No user/private auth values copied or pip freeze/direct_url used.
+
+Product is STILL partial fail-closed implementation_in_progress; T127–T130 work/physical retirement/full native fake tests not completed by readiness. Prior90subset not a new baseline/native pass. No service start or delivery authorized. Same228 Phase2 may proceed now with original exact acceptance and offline guards; no new assignment/task gate needed. API/CLI/Quality/runner code untouched; ISS017 original identity deferred/service internal cross-owner policy remains. One final DONE/BLOCKED still expected from228.

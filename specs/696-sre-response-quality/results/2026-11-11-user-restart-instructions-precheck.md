@@ -1,0 +1,14 @@
+# User asks how to stop/restart after manual target additions — READONLY precheck finds truncated JSON
+
+UTC2026-11-11T09:49:20Z. User requests instructions: «necesito reiniciar SytemDevAgent porque he metido targets nuevos en targets.json. Me puedes decir como pararlo y reiniciarlo? que pasos das?»; clarifies prior diskfull nowspaceavailable/«puedes continuar». This asks HOW, not agentexecution/destructivegoahead. No implementation/restart/sourcewrite assigned/performed.
+
+Actualreadonlyprechecks:
+- /root9.8G/8.9used/868Mavailable/**92%**,notfullnow; /tmpDIFFERENT200Goverlay/179Gfree/11%. No cleanup/install/rebuild performed.
+- All3listenersUP:sre8080/PID1369007,API8000/PID16661,frontend3000/PID18572. No signals/privateprocessenv/argv/HTTP/models/Taskcalls.
+- Currenttools/sre-response-quality/targets.json **4096B/82lines**,SHA075d1fe6b805f2c7c54ba17ff1ccca516223c732e723777c329504311ecb9e27. JSONDecodeError **Unterminated string starting at**,line82/col15. ExactEOFinsideexistingn1-quality-reviewnote. Actualcurrentbytes areEXACTprefixofknownlastvalid7506Bmanifest. Filetruncated, not merelynewruntimecache. Diskfullisplausiblecontextnotuniquelyprovedcause. No rawsecrets/bodyotherthanpublicconfignote read.
+- Historicalknownbackup `/root/soarplus-agentics/specs/696-sre-response-quality/.recovery/gast-target-254/new-targets.json` VALID/version2.7.0/7506B/19targets18enabled/SHA7a9c… . It ishistoricalapprovedGastsnapshot, NOTrecoveryofunspecifiednewUSERmanualtargets. DoNOTclaimnewtargets definitelylost; theymayremaineditorbuffer/localhistory/otherusercopy, noneinspected. No automaticrestore/overwrite/gitrestore/reset.
+- ExistinginstalledpublicC09profile payload30/publicmetadata5/loader7 read-onlychecksumcomparison hasNOmismatch. No actualhelper/runtime/evaluator/SDK imports/probe/calls. CurrentloaderglobalEVAL_TARGETS cachedinworkingprocess, so servicecanremainUPwhileondiskJSONinvalid; newexecwouldfailconfigread.
+
+UserwasimmediatelywarnedNOstop/restartuntilfullJSONrepaired/saved/validated; currentprocessleftalive. ReadonlybootstrapSOURCE fromknown256controller identifiesapprovedkeyMEMORYsource andfaithfulstartuprequirements; no credentialbodyread. Historical256controllerhardcodesold7506config/hash andnotreusableblindlyafternewtargetedits.
+
+Nextinstructions: saveCOMPLETEeditorbufferifavailable/validateJSON+targetschema/profilebeforestop, prepareexistinginheritedMongo/base/CA+approvedsingleprocesskeyinMEMORY(no shellsourceotheragentenv), revalidatePIDbeforegracefulTERM/waitfreeport, samecurrentvenv/namedpilot/twoflags/documentedconfig, privateoutputlogs+localcard/PID check. DoNOTdirectuserblindlykillhealthyservicewithinvalidconfig orimplybarelaunchcommandprovisionskey. NeedUSERnewtargetlist/fullbuffer ifrestorationrequired; backupbeforeunspecifiedneweditsnotauthoritativereplacement. No services/model/Git/package/sourcechanges fromthisreview. IssueISS032recordsconfigblocker, no newCR/implementationyet.

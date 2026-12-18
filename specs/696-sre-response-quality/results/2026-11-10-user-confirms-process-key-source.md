@@ -1,0 +1,7 @@
+# User confirms current process-key source and asks to proceed
+
+UTC2026-11-10T13:39:46Z. User exact: «si es esa ruta. se puede hacer ya el stash?» in response to proposed `/root/soarplus-agentics/agents/whois-agent/.env` as authorized current SystemDev process-key source, path ONLY, no value.
+
+This is a current USER source-selection confirmation, not speculative historical reuse. Existing actual own-Agentics lifecycle/stash gates remain valid; executor checks them. Source selection adds narrowly scoped in-memory consumption ONLYOPENAI_API_KEY by bootstrap; no .env writes/chmod/source/shell execution or other-agent configuration use. No new secret written to repository/generated helpers/logs/Git/argv/chat. No wholeenv/procenviron clone. Other inherited inputs follow runbook/current environment, no claim bitwisevalue equality to26738.
+
+Admiral metadata-only stat of exact source: regular file root:root mode0644. Contents/keypresence/value NOTread. Do NOT call it private0600/secretmount or silentlychmod. Open separate findingISS025 beforeclassification; worker must evaluate repository/security policy before reading or downtime, never bypass mandatory constitution. Current confirmation is permission to use an existing source for requested runtime, NOT authorization to introduce/store credentials or amend security policy. No mode/config edit permission inferred. All3services/currentcode still unmodified byadmiral.

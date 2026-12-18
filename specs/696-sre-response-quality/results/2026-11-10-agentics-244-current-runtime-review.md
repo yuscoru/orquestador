@@ -1,0 +1,136 @@
+# ANSWER244 — current runtime reviewed/candidate only, NOT verifier approval/startup
+
+Received2026-11-10T14:56:00Z; recorded before decision. Full safe answer below, inventory notation preserved.
+
+## Decision summary / boundaries (worker)
+
+OptionA is technically feasible as a pinned local-content profile, honestly NO VCScommit claim. Current package has15source+15executable-cache files, NO other package resources, plus7dist-infofiles. All30packagefiles regular/root-owned/0644/nlink1, canonicalroot; no symlinks/hardlink aliases/casealiases/sourceless/nativeextension extras. Metadata1distribution in expectedsite, no entrypoints. This is NOT a correctness/capability approval: significant artifact/state behavior differs from096, with compatibility/privacy risks below. Recommend proposedprofile approval ONLY for subsequent bounded startup/card, NOT actual evaluation acceptance.
+
+Read-only in-memory candidate profile assembled (NOT written/approved):
+`soarplus-runner-0.1.2-local-content-2026-11-10-v1`, schema`soarplus_runner_local_content/1`, approval_state=CANDIDATE_NOT_APPROVED, provenance=local_content_no_vcs_claim. CanonicalJSON8961bytes,SHA256d145b281770cf31fd56daab66ba6fe078e77750c94efecf39f4d8b20c3080daa(sort_keys=True,separators=(',',':'),ensure_ascii=True). Complete safe content data follows; expectedmustbecome pinned ONLYafter user approval, not recomputed from live files at eachstart.
+
+HEADf42d5f15a40bd0dbe1dc9e9b911bb71d29901d1e/indexempty/ONLY tracked dirtyREADME. Stash5dab7ec9b6b2bade605f3ede39bfab79417431c7 unchanged; legacy104/storednative protected. Listener metadata:8080DOWN, original3000/18572+8000/16661UP. No writes/newhelpers/files/results/SDK or product imports/test/preflight/HTTP/network/DB/models/evals/services/Gitmutation. Only stdlib source/metadata reads + IN-MEMORY cache code comparison(compile/marshal, neverexec/import/write/build).
+
+## Complete package candidate inventory
+
+Canonical site `/tmp/sre-system-dev-venv/lib/python3.12/site-packages`; package`soarplus_runner/`. Root and __pycache__ directories0755/uid0; ALL rows regular0644/uid0/nlink1,541880totalpackagebytes. Only these30files exist. No casealias sibling/symlink/pathescape/hardlinkalias. PrefixP=`soarplus_runner/`.
+
+SOURCE relativepath|bytes|SHA256:
+```text
+P/__init__.py|241|39b326d5c253ce958aec0efac2a8ddd816d8fc7ec888a2338c770863d00c5e90
+P/artifact_registry.py|14240|1606e1aca779d75049627a24cc0519e21ac9a82b0e495a389d7d83340766e6b6
+P/artifact_tools.py|9141|35f2c2e5358b9685cc91ad505adcb7213c03b8b1e161e72515c4384211ebaf5d
+P/artifacts.py|16117|bfee179dd8b68a7b253fef741a0ccc24b1945d354473dc99e55994cd4e4e9e37
+P/attachment_tools.py|4236|b9a9632fc49cbe4ebe864930bdf7d2997479858824deff013992a4af6b9a1404
+P/attachments.py|4584|42b02e6c44645c7062c6f2f4e05e0175dae291d0fd76db7fd4eb82015c70c94f
+P/concurrency.py|4897|4eeb625417908b7fe9a561f82f785e8e04347a1d9ecee40d2eb25d4c798c442c
+P/guardrails.py|18852|d0c587620f5994ed7c7dc8b5c68c9f26c0e3ea531be5d48651b8ce0539f5c7fd
+P/inline_policy.py|14376|446914c9f8a168807304bb2b9a890373c9bda0d58311cb5f517f9a8e2017917c
+P/monitor.py|3480|c9f64a8a3fdfe7c91a252ee269526171e1ac95c1da5e59d8cd4fe124d0a15bb8
+P/reasoning.py|1731|99bfe18e2699c8c63184f043376cb2306e06fc58db9b58e9bd09ee0cba75e50b
+P/redaction.py|8117|7418223199840ab50704f870f5e4a9a213dfc0f1155b0d5a0452c9a47edd8648
+P/resilience.py|5466|d0772f43c8e546fb88da4be746b01a16b80c46d239ed7c286133186576aeb23b
+P/runner.py|141879|80b077455c637ecf7d30ac6d26760d4e35bbd8e565f278fa71c1e3ac1e1903b5
+P/task_store.py|12568|93ae317b71f22a50b20b4ed29bca3f29ed9239c1fa7feb3fa77202c6520fb204
+```
+
+BYTECODE prefixC=`soarplus_runner/__pycache__/`, suffixeveryrow`.cpython-312.pyc`:
+```text
+C/__init__|477|5f7276071556d2f9f22048bd4af66f07a229d5e6078af6bff55b86b30515cb27
+C/artifact_registry|19413|8991e08db2fb3ffe905c2a406e68c418ffaf7020b76e1f867596e68607d57c57
+C/artifact_tools|11655|4e8a8a152ff2407c2a64a684bbfd77ecd5bbcddca6d0ced570abdf9da7bcc79e
+C/artifacts|20931|7b8037d7390da6d08fea2dbe5e2c5fcf9e6ee617b9db1dee952849c5fac08426
+C/attachment_tools|5289|61b07b6096ce625a447abc7050c7f9d3aa919cb575895a7577c997c4d5e9a9c8
+C/attachments|5954|73e30ab5569792d9bcc6a200baa3a2c75396a3db0d9b27d4b1a886dc3e7fb73e
+C/concurrency|6506|4de5de0189c03c73e18b873c41a157fedd28ec591cda4f19a0f41f94c684c0fa
+C/guardrails|15629|dc3b81d3c75234cd4fdc0d010271daf5e7182b91ba71c1ae463b02c8269fc59d
+C/inline_policy|16902|3e23f122984306fa2bc5f2aa4751c590e3a1c39a8f6b1500847a1ab3aa127e29
+C/monitor|3445|91fa3a0b7ca3740a2d02e5724bc6594092972e9dc8fcc4c6e9baf752ebf06b59
+C/reasoning|2476|dff798755b7d18aae2f0a467aec090042665417d180a9947009a48dab5df545e
+C/redaction|11680|d79872fe0822d5ad7fb893f50c2e935b6361a84cbdc3296e3f98ed16549404d9
+C/resilience|8616|e76e39df690fa7ae82f75e7331f752f19b77e7b47971c632b2a8b03a00e603ac
+C/runner|137714|d5c0905b6f9b7777196d175ee5562d044b6ac8b0b8e2f178fc627529344fbc1f
+C/task_store|15268|5bf730e41a0e4a2368dae3ea7be05ff3191ef886760edede41467d3f55966803
+```
+All15magicmatchCPython312cb0d0d0a/PEP552flags0(timestamp), sourcepair present, header timestamp/size match current pairedsource. -B/PYTHONDONTWRITEBYTECODE DOES NOT bypass reading these valid caches. Compared in-memory compiled reviewedsource with parsed cachedCodeType recursively(name/qualname/args/locals/stack/flags/opcodes/constants/names/freevars/cellvars/exception+line tables/firstline; filename excluded).15/15equal includingnestedcode. No cache exec/marshal-code execution/import/py_compile/output/write; compile only in memory. Source/cache consistency, not behavior/security proof. No source-less.pyc/.so/.pyo/otheropt-tag. Pin BOTHsources+caches; regenerating/touching later should fail exactprofile, not autoaccept/rewrite/delete.
+
+## Distribution/resources/loader candidate
+
+Canonicaldistsoarplus_runner-0.1.2.dist-info, exactly7regular0644/uid0/nlink1 files; one normalizedname distribution in expectedsite/no entrypoints, RECORD37rows ALLwithin package/distinfo, NO outside executables. Five publicfiles to pin:
+```text
+INSTALLER|4|ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508
+METADATA|1707|4d69a27ddc405754981477e7ae5d24fe67285678c30280cb7f0a6951356ace1e
+REQUESTED|0|e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+WHEEL|91|98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa
+top_level.txt|16|791b7d23e2db369a68d67e4c1d0fe219cd4f149ef8f3730a8669349286f7130c
+```
+Specialnonexecutablemetadata:
+- direct_url.json58B:LOCAL/noneditable/vcscommitrequestedrefnull/sensitiveURLpresentFalse. NOrawURL/URLhash exported/pinned. Semantic tuple only, noVCSclaim. LocaloriginPATHnotauthenticated.
+- RECORD2830B:diagnosticexactmembership37/public20source+metadata recordedhashes matchactual/15cache rowsNOhash. OriginURLrowhash deliberately NOT read into approvalmanifest/RECORDrawhash NOTpinned. Validate structuralmembership/nonURLpublicrecords, NOTtrustRECORDas expectedcontent. Own30approvedpayloadhashes are authority.
+
+Interpretercandidate /tmp/sre-system-dev-venv/bin/python explicitallowedlink->/usr/local/bin/python3.12,CPython3.12.11,cachetagcpython-312/magiccb0d0d0a/optimize0; binaryregular0755/14472B/SHA0e6475dfda68a9b2d93501449fc47593ca169010e8f4881577b97463fd0c1263. DoesNOTpin dynamiclibraries/OS/wholehost.
+
+Loader PUBLIC source metadata(all0644):
+```text
+_virtualenv.pth|18|69ac3d8f27e679c81b94ab30b3b56e9cd138219b1ba94a1fa3606d5a76a1433d
+distutils-precedence.pth|151|2638ce9e2500e572a5e0de7faed6661eb569d1b696fcba07b0dd223da5f5d224
+google_cloud_aiplatform-1.148.1-py3.12-nspkg.pth|1015|0bded1b6ecfa60ab0904e857e7061834fb4662d935dfa0d565f916dcf1482f22
+google_generativeai-0.8.6-py3.13-nspkg.pth|467|492187369ed89466a43eca61c645a6d1f2a0de9ceb7d0611438d993ed88f17ee
+_editable_impl_system_agent.pth|43|2477f4d8f30b320193fd1217e502105f2d297e068a27e04fe0194bf7cd472f6c
+_virtualenv.py|4342|6cf30c56faf2a55228914dbbd17f8088ed371ebb08f5e7fa6fd931f913fcaf1d
+_distutils_hack/__init__.py|6800|ced72e54431ecf2d8d7dbd8a1e27724f1b171af3ca1503c304bf11c59a7fe861
+```
+pyvenvpublicpolicyhome=/usr/local/bin/include-system-site-packages=False. Editablepth adds ONLY repoagents/system-agent path; otherpth execute virtualenv/distutils/Google namespace setup. Hooksource inspected statically/notexecuted. Namespacepthfilenamepy3.13not evidence a313runnercache executes; actualrunnercaches312. OtherAgentfallback hasanother012copy(243), currentpthdoesn't add thatsite. Futureguard rejects COMPETING ACTIVE sys.path/distribution candidates, not unrelatedvenvelsewhere. No inheritedPYTHONPATH/processenv inspected244; futureactualeffectivepath must be verified insideguardedstartup.
+
+## Semantic review / risks — NOT new approved behavior
+
+Compared096:10/12oldsourcefiles identical;runner/artifacts changed;3extra. CurrentauthorizedrunnerrepoHEADdbd0a4…also NOTthispackage(only5commonPythonmatches;eval-layout files/runner/task_store differ). No availableGitcommitprovenance established; donotlabel096/dbd. RECORDconsistency!=correctness/buildorigin.
+
+- artifact_registry.py42–55 protects database-owned artifact/published-state keys during request merge/upsert;runner1295–1300/1372–1377 nowusesit. Changes request-vsDBprecedence for thosekeys, not SREtracking/sink identities.112–193 registers artifacts via Mongo update/sequence/update;contextIDchecked, registryfailures swallowed withwarnings.220–256 upload/publish registration;273–324 ARTIFACT_NOTE defaulton+cappedconversationinventorynote. Important: multiwrite alias creation can be incomplete afterfailure(claim succeeds,sequence/updatefails);no transaction/exactlyonceproof. Rawkey/exceptionwarningdata anddescription->promptmetadata neednegativeprivacy/injectiontests;noactualleakobserved. DB-ownedentries trusted as persistedmetadata, not universalcaller-ownerACL.
+- artifact_tools.py30–71 resolvesaliases/currentconversationkey, otherwisecontext-check+S3HEAD+register.119–174/177–199 loadartifact/native-or-extractedPDF/DOCX/XLSX/textchunks andmayappendnativefiletoLLMrequest. PotentialS3/DB/contentI/O, not eval-onlycapture. No actualI/Otested/performed. Asyncpath includes synchronousS3HEAD(possiblelatency/blocking). Availabilitymodule!=exposedSystemDevtools:runner imports capabilityContextVar;no sourceproof allnewtools automaticallyregistered tothisagent.
+- runner.py196–233 save_artifact supportsoptional session/custommetadata+registry;1262bindsregistrycollection.1419–1427registersincominguploads;1718–1795changesattachmentmodes/capabilityContextVar anddefaultartifactnote appended as ANOTHER user_contentpart;2225finally resetscapabilities. No newinitialstartupregistrywriteidentified:changeslieper-task/artifactexecution;main_asyncbootstrapindexpathunchangedvs096. No model/artifact/evalcallsrequiredmerelytodefinemodules.
+- Compatibilitycounterexample: restoredlegacy native_evidence.py75/121–122 comparesfirstTaskusertext to CONCATENATEDnativeuserparts. Newrunner1779–1794 canappendartifactinventorynote; ifnonempty,question+note!=question andlegacynative-recoveryfallback canrejectotherwisematchingroot. NOTliverepro/allcasesbroken:completeextensions mayavoidfallback/notemayempty. Existingmultipart/contextlimitations predatethistoo. Mustdisclosebeforeclaiminglegacyevaluationswork;contentprofiledoesNOTfixit.
+- artifacts.py75–149,322–353 factorspublishing/reusesregisteredpublishedrefexactversion/marksregistry/addssave_text_artifact. ActualS3/APIpublicationonlywheninvoked,notstartup/evaluate-onlybuiltin. Rawexceptionreturn/logpathsremainpotentialprivacyconcern;no downstreamredactioncompletenessdemonstrated. No blindfileopening/evalpermissioninferredbyprofileapproval.
+- reasoning.py12/17–46:ENABLE_REASONING_CASCADE source-defaulttrue(actualenvNOTprobed);appliesstringREASONING_EFFORT fromconfigtoLiteLlm._additional_args,removesthinkingLevelaliases/addsallowedparam/logsvalue. Configuresrequesteffort, DOESNOTcollectprivatethoughts. Noenum/rangevalidationhere;providercompatmayfail. Runner1643callonlyper-taskAPIconfig,notstartup/judgecreation. Runner964deepcopywith967fallbackself.agentmeansnewmodelmutationcouldpersist/crossrequestsifdeepcopyfails;staticconditionalrisk,noruntimefailureobserved.
+- Usage/privacy/sourcecore:monitor/redaction/concurrency/guardrails/task_store/attachmentpolicy/resilience match096;runnerdiffdoesn'tchangeusagesummary/standardADKUsageMetadataflow/canonicalAgenticscurrent_tracking/current_usage_sink. Reasoning/artifactnote canindirectlyaltertargettokens/prompts;cannotclaimoldrequest/costparity. LegacySREbuiltinbypassesordinarytargetLLMroute,SDKjudgesseparate;no correctness/SDKcompatibilitytests244. Sourceattestationwon'trepairknownordinaryTaskFK/owner/rootlimitationsorcertifymutableinputdata.
+
+These are reviewfindings/risks, NOT edits/permissiontoexerciseartifacts/modelcalls. Recommendexplicitacceptanceonlyforboundedavailabilityafterpolicyimplementation/tests,then separatelyscopedlegacyfunctionalvalidation,especiallymultipart/artifactnote.
+
+## Import boundary / smallest honest failclosed policy
+
+Currentpilot preflight51–66 callscheck_runtime BEFORErunner_check. RestoredprobeimportsGoogleADKevaluators/localwriter,notdirectrunnerimport. Pilotdirectfromsoarplus_runner.runnerimportrun_agent114 AFTERsuccessfulpreflight;agentimport108alsoafter. Inknownchainnoexplicitrunnerimportprecedespredicate, butthirdpartysite/pthalreadyexecuted/dynamicimportpathnotprovedfromstaticnames. NOT universalpre-executionsupply-chaincontrol.
+
+ProposeNEWstdlib-onlyrunnercontentverifier FIRSTinpreflight BEFOREruntimeprobe/agentimport;failifsoarplus_runnerorchildrenalreadyloaded. Bind sys.executable/prefix/canonicalsite/package/distinfo toapprovedprofile;enumeratenormalizeddistribution/packagecandidatesonACTUALsys.path,rejectambiguous/competingcopies/noncanonical/symlink/casealias/zip/sourceless/unknownrunnerloaderrouteWITHOUTexecutingunknownhooks. StandardPathFinderplannedorigincanonical__init__.py/submodulefiles. After normalimportcheck__spec__/__file__/__cached__origins;noeviction/reload/monkeypatchforcepass. Knownpinnedvirtualenv/distutilshooks don'tintentionallyrouterunner,unexpectedmeta/pathhookroutingmustrefuseorseparatelyreview.
+
+Pin30payloadfiles/membership/type/mode/rootownership/nlink1+2dirs;pin5publicdistmetadata+exact7membership/version/name/entrypointsnone;specialdirectURLsemanticlocal/noVCS/noeditable/noURLcredentials,RECORDsafeparse/membership/diagnosticpublichashes(nottrustanchor/noURLhash). Pin7loaderfiles+interpreter/cachetag/magic/opt0/publicvenvfields. Refusemissing/changed/extraexecutableORresource/cache/metadata/source-less/alternatemagic/opttag/header/sourcepairmismatch/fileescape/alias/hardlink/duplicate/invalidprofile/parse/versionmismatch. No wildcardextras/automaticcachedelete/recompile/write/profileupdate. Requireexactapprovedpychashes too,not-B-as-bypass. Strictcache/interpreterpin intentionallybrittle:legitimatecache regeneration/touch/newbuild needsnewreview/profile,notautoaccept.
+
+verified=TrueONLYexternallyUSER-approvedpinnedmanifestdigest+allchecks;reportverification_kind=approved_local_content/profile_id/version,VCScommitnullhonestly. Preservepublicfailurecoderunner_reference_unverified/safeinternalreasoncodes. Expectedmanifestreviewed/pinned,notlivecomputedonstartup. CandidateJSONapproval_state informational;trustexplicituser-approveddigest/codebinding,noteditableapprovedflag.
+
+Genuine096optionmayremainonlywithgenuineVCS096ANDitsapprovedfullsource/cache/resourceprofile.CurrentNoneNEVERsatisfies096;version/VCSlabelalonecannotpasswrongcontent.No096cachemanifestproposed,donotautoenableunprofiled096runtime. No falsemetadatawrites/expectedNone/returnTrue/guardoff/PYTHONPATHworkaround/customsourceloaderbypass.
+
+Limits:exactprofileverifiesreviewedrunnercomponent+limitedloadersurface, NOTwhole270dependencies/libpython/sharedlibraries/OS/hostsecurity/behaviorcorrectness/originalbuildcommit/liveproviderdatastate/defenseagainstmaliciousconcurrentwritesbetweencheck/import. Cannotclaimexactloadedbytesfromdiskhashalone:requirepreimportstate/origin/cachepolicy+actualpostimportoriginevidenceinfutureboundedstartup. NormalPythonsite/pthrunbeforeguardregardless.
+
+## Proposed edit/test scope — AFTER concrete userpolicyapproval only
+
+OnlyAgenticsopspaths:
+- existing specs/696-sre-response-quality/integration-pilot/dev_pod.py:runner_checkdelegation+attestationfirstorder/safeprovenance,noeval/agentlogicchange.
+- NEW .../integration-pilot/runner_reference.py stdlibverifier.
+- NEW .../integration-pilot/runtime_reference/soarplus-runner-0.1.2-local-content-2026-11-10-v1.json approvedprojectionexactcandidate+fixeddigestbinding(noURL/key).
+- NEW .../integration-pilot/tests/test_runner_reference.py+newseparateallowedvalidation/evidenceworkspace,documentedPython.
+- No installedpackage/SDK/metadata/cache/env/requirements/provider/API/frontendchange;ALL104returnedlegacyfilesbyteexact.236/237/239/242/stashuntouched.
+
+Offline testPLAN(notrun):stdlibsyntheticpackage/distinfo/cache/pathfixturesONLY,norealruntime/SDK/.pthimports. Matchapprovedfixture;singlebytesource/cache/resourcechange;missing/extrapython/resource/cache/metadata;malformedprofile/version/provenance;stale/header/opt/magic/source-lesscache;pathescape/symlink/casealias/hardlink/duplicateactivedistribution/wrongplannedorigin/preloadedmodule/unknownloader;invalidRECORDtraversal/extra/member/URLsecretfiltering;NoneVCSnever096;fakeVCS096wrongbytesrefused,genuine096onlywithexplicitapprovedfixtureprofile. ExpectedNOTtakenfromlivefixture/unknownprofilesfailsafe;errorsneverincludecredential/URL/body. PilotordertestAST/stubbedprobe,norealpilot/SDKexecution. No testswritten/executednow,nonewdependencies.
+
+Nextuserdecision:approveexactcandidatecontent/policy+documentedrisks/exactedit/offlinetestdelta;reviewNOTautomaticapproval. Afterimplementation/evidenceaccepted,separatelyscopedONEstartup/cardattemptunderown-roleopsboundaries,NOactualevals.8080stillDOWN;noremedy/startupclaimfrom244.
+
+## Admiral receipt judgment
+
+Inventory/staticreview received, no implementation/startup acceptance. Worker reports candidate digest but exact canonical JSON was not transmitted; do not claim independent reproduction of d145… from prose. Review-data projection may use a separate explicitly named/hash-verified orchestration schema, with transparent different digest, before any approval. Findings affecting future legacy validation must be recorded before classification; no hidden runner/provider fix. Concrete policy/manifest/edit/test delta must be presented to user before implementation.
+
+## Independent review / concrete draft prepared
+
+Admiral independentlyverified30payload/541880B/allbytes-modes-uid-nlink-membership/dirs,5publicmetadata+7loaderSOURCEmetadata,37RECORDmembers/interpreterhash and15source-cacheCodeTypepairs nonexecuted/inmemory. Newexplicitprojectionchanges/CR-017-runtime-reference.candidate.json7482B/rawdf2f603688cb562dd13d03047ce8b1d21cdd7c22942132fb4b38d76c835ff00b containsreviewdatawithitsowndigest,notworker'suntransmittedcanonicald145JSON. No secretURLs/hash/privatefilebodies/imports/writesintoproduct.
+
+ISS027openedBEFOREclassification; exactrestorednative_evidence65–139/installedrunner1770–1802source supports conditionalartifactnote/fallbackmismatch, no actualfunctionalrepro. ClassificationENVIRONMENT_OR_DATA/compatibilityforlaterguardedvalidation,nothiddenproviderfix. Other244risksdisclosedstatic/untested.
+
+CR017DRAFTFR-O01/SC-O01/C09/T143-T144concretepolicy/proposedexactpaths/offlinefixturematrix ready. Manualscopedconsistencyrecord results/2026-11-10-cr017-consistency-and-review.md includesrealprerequisitecheck/nativeSpeckitcapabilityabsence/optionalcommithooksnotrun. No implementation/policyapproval/test/startup implied; usermustapproveconcretedelta,then T143offlineevidenceacceptedbeforeT144ONEstartup/actualown-sessiongate.8080stillDOWN,lastconfirmed3000/8000UP.

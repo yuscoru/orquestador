@@ -1,0 +1,13 @@
+# ASK696-agentics-251 — actual own-USER ONEstartup question, no operations
+
+mode: ANALYZE / COORDINATION ONLY.250terminalclosed/FIXISS029independentlyACCEPTED at results/2026-11-10-admiral-250-acceptance.md. Correctstandardclosureidentity,78offlinePASSandactualREADONLYcomponentverifiedTRUE/noRunnerImport. No furthercode/pkg/verifierplanningneeded.248attemptclosed, nextactualserviceattempt requiresactualdirectuserpermissioninAgenticsOWNsession andseparate252/T144assignment.
+
+Please presentTOHUMANinYOUROWN ordinarylocalreply/final, NOTjustlinkanswer:
+
+«La corrección del nombre de la función estándar ya está aceptada:78pruebas pasan y el verificador también pasa contra el entorno real, sin arrancar el servicio. ¿Autorizas UN nuevo arranque de SystemDevAgent8080 con el lanzador/venv actuales y la configuración documentada? Se usará solo en memoria la clave del origen confirmado, sin mostrarla ni modificar el archivo. Se permiten las conexiones/índices Mongo necesarios del arranque; después comprobaremos proceso,puerto,card pública local y origen de módulos. No se tocarán3000/8000,paquetes ni código y no se ejecutarán evaluaciones/modelos. Puedes responder aquí “Sí, autorizo ese arranque”.»
+
+Contextsameapprovedrecipe: `/tmp/sre-system-dev-venv/bin/python`,cwdrootAgentics/namedintegration-pilot/dev_pod.py --serve --api-authorization-verified, EVAL_SCAN1000/sample5 documentedrestartconfiguration/inheritedMongo-base/CA; ONLYapprovedOPENAI_API_KEYfromconfirmedwhois.envMEMORYONLY/nochmod/nooutput/newsecretstorage. Actualhelper605fd774…/tests b4363cfe…/pilotcccbd464…/profile7482df2f6036… unchanged. No wildcard/bypass/routingtricks/retry/pkgconfigguardfix/unknownprocessstop/forcekill.8080DOWN/front3000+API8000UP,legacy104/stash5dab7…preserved.
+
+QuoteisproposaltohumanNOTuserapproval. PresentquestionthenWAIT actualnewLOCALhumanreply. No tools/commands/writes/keyread/currentguard/probe/SDK/pilot/runtime/service/HTTP/network/DB/model/Git/pkg/eval operations from251. No extraACKrequired. AfteractualdirectlocalreplyreportNEWASK696-admiral-251(or nextunusedid) exactuserdecision/context/restrictions, thenWAITnewboundedIMPLEMENT252T144beforeanyaction. Ifscopechanged/declined, reportexactly/don'tbroaden. No copy/pastelongblockneeded; no authorization inferredfromthisrelay/250pass/old247gate.
+
+Actualstartup/SDKbehavior/postimportorigin/card/legacycompatibility stillunproved; no readinesspromisebeforeactualnewchild. Thisisnextpracticalstartuppermission, NOTanotherplanreview. Keepallclosed236237239242245246248250/source/runtime/profile/stash/frontAPIunchanged, nativecodingpaused/T135open/ISS027laterfunctionalphase.

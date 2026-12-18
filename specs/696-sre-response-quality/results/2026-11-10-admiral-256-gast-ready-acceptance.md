@@ -1,0 +1,20 @@
+# Independent acceptance256 — Gast configuration + fresh SystemDev restart ready
+
+Decision: ACCEPT T146/CR018 localconfiguration+reload. **USERmayrelaunchtheirGast evaluation viaexistingDEVAPI now**, usinglegacy`eval_targets:["gast-agent"]`. TeamhasNOTlaunchedanyactualevaluation/model/Gastsourceinvoke/replay/DEVAPIcall. NotGastfunctional/score/evidence/cost/accounting/persistencecertification.
+
+Actualworkercompletion2026-11-10T20:01:54Z/receipt20:09:20Z. ReadactualRESULT/FINAL/RESULTJSON/protectedprojection. ActualOWN255gate+separate256assignment/continuation, oneidentitysafeTERM1222580/start76601552at20:01:44Z/exit+8080free20:01:45Z;ONEsamegoodvenv/pilot/twoflags/cwd/config/keyRAMstart/newPID1369007/start77397212. ChildRUNNINGexitnull/controller0, no retry/forcekill/unknownprocessstop/pkgcodeconfigfix.
+
+## Independently verified availability / config / protections
+
+- FreshLIVE`ss`/PIDstart/cwd/exe checks: **8080LISTEN/new1369007/start77397212**,cwd/root/soarplus-agentics/exe/usr/local/bin/python3.12. Old1222580no8080socketownership. Originalfront3000/18572/start13401168 andmonitorAPI8000/16661/start13344945 remainUP/UNCHANGED.
+- ActualnewchildreferenceverifiedTRUE/approved_local_content/profileIDsoarplus-runner-0.1.2-local-content-2026-11-10-v1/version012/commitnull; independentsetcomparisonALL15loadedmodule source/cacheorigins exactapprovedcanonicalprofile. Actualpostnormalimportbefore run_agent, NOToffline26/78/readonly250substitution orfalse096VCSclaim.
+- WorkeractualONEpublicLOCALGET/.well-known/agent-card.jsonHTTP200/nameSystemDevAgent/urlhttp://dev-jcorujo-agent:8080/protocol0.3.0/cardversion1.0.0. Safecardfields checkedfromactualcontrollerresult; no extraadmiralHTTP/runtime import/privatePIDenv/rawlogread. Actualcard!=manifestversion2.7.0/GastAgent, no DEVAPI/auth/discoveryproof.
+- Sourceconfigexact7506B/SHA7a9c2514d863a072d3bc2e13a48eee3efe190dbebf0b1fb8a938b5a8343c6952/version2.7.0/19entries18enabled/Gastagentgenericenabled, unchangedbefore/after. NewexecAFTERconfigedit +knowncanonical103f42configuration.load_targets/EVAL_TARGETS=load_targets()normalpreflightimport givesfreshconfigurationinference; explicitly NOTruntimeprivatememory/actualtargetlist/selectorprobe/Gasteval observed. No logging/debugendpoint/sourcepatchmanufacturedproof.
+- Independentlymatched103OTHERlegacyrawbytes/modes=f42/new13nativeadditionsabsent/targetexception;codepilotccc/helper605/testsb436/profile7482df/package30/publicmetadata5/loader7/270exactpins/sealed236143/GitHEADf42/indexempty/onlytrackedREADME+authorizedtargetsM/rootREADME29bcc25…/stash5dab7… stable. Immutableprotectedprojectionbefore==after EXCLUDESexpectedownedPIDchange/oldlive252logmtime; closedhistorypreservationreportedwitholdlogSTATonly/shutdownappendallowed. NofalseALL104f42claimorwholeprepostPID equality.
+- NEW2560700/files0600/controllercompiledINMEMORY/docs15defs checked. LiveNEW256startup.logmayappendnormally; don'thash/read/dumpbody/exactmtimefreeze. Old252logfinalSTATseparatereferencewithoutbodyread/hash, no `.env`/key/URI/privatecapture/Git writesbyadmiral. NormalnecessaryMongo startup/index effects explicitlypermitted, nooperatorDB/evaluation/scoringproof inferred.
+
+## Closure / remaining
+
+T145config/offline26accepted earlier; **T146actualreload/readiness/origin/protection nowaccepted**. CR018CLOSEDLOCALLY/ISS030targetabsence+refreshresolved. HistoricalTask67037…A2Acompleted/builtinValueError/exactpredicate/coststillnotuniquelyproved, doNOTclaimsuccessfulre-evaluationor0cost. USERretrynewIDisnextfunctionaltest, no teamautoinvoke. DefaultALL-enabledfutureSystemDevrequestswithoutfilterincludeGast(approvedscope), no newJob/cron/scheduler/deployment.
+
+Frontend/API untouched/read-onlymonitor8000retained. Currentservices/configreference LOCAL-SERVICES.md refreshed. Leaveall3running/no unassignedrestart/code/pkg/profile/metadata/env/TaskBresume/manualcommit/push/ADO/PR/deploy/stashapply/drop. NativeCR01415/16codingPAUSED/T135OPEN/ISS027+244functionalriskslaterguardedvalidation/ISS0250644source-riskunchanged. C01–C09functionalshapes/judges/metrics/profiles unchanged.

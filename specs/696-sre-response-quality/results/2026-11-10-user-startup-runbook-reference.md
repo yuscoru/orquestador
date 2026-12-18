@@ -1,0 +1,10 @@
+# User supplies correct SystemDev startup runbook
+
+Exact user:
+> /root/soarplus-dev-orchestration/specs/696-sre-response-quality/RUNBOOK-local-systemdev-api-frontend.md
+
+Read entire current896line document in three contiguous reads. Verified startup sections5/8/19: existing /tmp/sre-system-dev-venv/bin/python + exact named dev_pod.py, standard --serve --api-authorization-verified, requires process OPENAI_API_KEY already provisioned; no child-worker/manual-dev-pilot. §19.2 secret mount path is explicitly placeholder; no current exact secret source named. §2 assumes pod API_DB variables, not proof current SystemDev MONGO_URI construction. Historical EVAL_SCAN1000/sample5 are examples, not proof currentPID config. Current stack remains3000/8000/8080, not historical8001 profile. No rebuild/install/reset/config edit/real evaluation permission from merely reading this runbook.
+
+Next minimal metadata check under already approved reproducibility preflight: ASK241 READONLY may report ONLY required-name nonempty booleans from worker's OWN CURRENT INHERITED environment (the runbook's preflight test), not /proc/serviceenv/.env/sourcefiles, no values/hashes/lengths/URLs/presence sampling of other secret stores. This narrow scope explicitly replaces prior240no-presence-probe restriction for241ONLY. No product imports/actual preflight invocation/no DB/network/service/Git/filesystem writes. Existing user gate already permits preparatory checks/startup configuration use without displaying credentials; not new private credential-source access.
+
+This check does NOT prove inherited worker config equals current26738 config or resolve faithful-restart provenance merely by names. It determines precisely which inputs are already available vs which nonsecret source location is missing, avoiding repeated generic asks. Current mapping still needs evidence/user confirmation before new implementation. Both actual direct own-role gates remain valid; no further generic approval requested.241 now analysis only (not reuse for IMPLEMENT), future implementation242 only if inputs/approved bounds satisfied.

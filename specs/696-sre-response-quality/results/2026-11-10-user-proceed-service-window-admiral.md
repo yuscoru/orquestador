@@ -1,0 +1,7 @@
+# User wants to proceed — service-window intent in admiral, direct executor gate pending
+
+UTC2026-11-10T12:06:26Z. Exact user: «ok, procedemos entonces?» after confirming all three service roles and DEV API evaluation channel.
+
+User intent: proceed recovery while preserving wanted local frontend3000/API monitoring8000/SystemDev8080 final state. Proposed coordinated window ONLY8080 graceful stop -> selective111stash with236preserved -> verify104legacy/f42/native13absent -> restart8080 same approved existing launcher/config/venv -> bounded readiness. Existing user own-Agentics111stash permission covers no service stop/start. This admiral-session request does not replace explicit executing-own-session destructive/operational gate. No238assignment or signals/stash/restart performed.
+
+Next explain once: prior gate authorized stash but not service lifecycle. Ask user to authorize full8080window directly inAgentics, including interruption and necessary Mongo connections/index bootstrap, currentconfig use without editing/printingsecrets, no changes to3000/8000/.env/packages, no evaluator/provider calls. Executor reports actual local gate and waits fresh bounded assignment. Revalidate exactPID/listener/cwd/exe and reproducible relaunch BEFOREstop, don't leave service down by guessingcommand. No credentials displayed/exported, no private process-environ dumping. Actual evaluation via DEV API later, no real calls from this proceed question.

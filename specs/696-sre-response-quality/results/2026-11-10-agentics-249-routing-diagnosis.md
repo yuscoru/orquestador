@@ -1,0 +1,59 @@
+# ANSWER249 — actual standard FileFinder closure identity typo, no repair/start
+
+Full answer savedbeforedecision, receiptUTC2026-11-10T17:17:42Z.
+
+```text
+[ANSWER id=696-agentics-249]
+mode: ANALYZE READONLY — concrete standard-loader identity mismatch identified, NO fix/service retry.
+
+Exact observed mismatch (normal existingvenv, not -I/-S/env-i)
+Executed explicitly authorized bounded metadata-only normalPython-B probe in/root/soarplus-agentics withPYTHONDONTWRITEBYTECODE=1. Normal site/.pth initialized; then EXACT namedpilot stdlibheaderimports and approvedstdlib-onlyrunner_reference import, ONLY_context/identitydata. Temporarilysys.path[0]=namedpilotdir toemulatescriptlookup, no persistentPYTHONPATH/loaderchange. Nevercalledverify_reference/component/postimport/preflight/pilot/SDK/runner/agent/run_agent. No key/.env/procenv/argv/log/network/DB reads/calls or fileswritten. Ordinary site/stdlib/helper import machinery ran under explicitdiagnosticpermission; no finder/hookcallbacks manuallyinvoked for diagnosis.
+
+Observed meta_path (before ANDafterhelper identical):
+(_distutils_hack,DistutilsMetaFinder)
+(_virtualenv,_Finder)
+(_frozen_importlib,BuiltinImporter)
+(_frozen_importlib,FrozenImporter)
+(_frozen_importlib_external,PathFinder)
+unexpected_meta_routes=[] — noneofthese causedpredicate.
+
+Observed path_hooks (before ANDafterhelper identical):
+(zipimport,zipimporter) matchesallowed
+(_frozen_importlib_external,FileFinder.path_hook.<locals>.path_hook_for_FileFinder) soleunexpectedroute.
+
+Helper currently allows instead:
+(_frozen_importlib_external,FileFinder.path_hook.<locals>.path_hook).
+Standardnestedfunctionnameispath_hook_for_FileFinder, NOTpath_hook. Actualwrong/expecteddifferenceisqualnamerepresentation, notunknownextrathirdpartyhook. CachedimportertypesseenONLY(_frozen_importlib_external,FileFinder),matchesseparatecachedpolicy. runner_modules_preloaded=False. Probeinterpreter/prefix=/tmp/sre-system-dev-venv/bin/python,/tmp/sre-system-dev-venv,CPython3.12.11.
+
+ObservedEQUIVALENTnormalcontextnow, NOTretroactivecapturechild1199907tuples;248savedonlyunknown_import_routing. Thissingleexactmismatchdeterministicallytriggerssamefirstpredicatewithoutotherunknownmetadatahook. Can'tsayoldtuplewasrecorded/allfutureconditionspassed.
+
+Source proof / responsible implementation
+- helper runner_reference.py37–38:_ALLOWED_PATH wrongliteral;151–152(setsubset)emitsunknown_import_routing. CurrenthelperSHA0442f0746a796dd9e8a259948e53342aaae888c8e31621c65c4f1cc3a3d36f33unchanged.
+- publicCPythonsource/usr/local/lib/python3.12/importlib/_bootstrap_external.pySHA9bde390a6f254cf6641bfdba053084c1d506c7324c142131c695d030662ab63d.
+- FileFinder.path_hook1680–1695 DEFINESpath_hook_for_FileFinder andRETURNStheclosure. Closurechecksdirectorythenreturnscls(path,*loader_details).
+- _get_supported_file_loaders1728–1736 suppliesextension/source/sourceless-fileloaders.
+- _install1744–1749 registers sys.path_hooks.extend([FileFinder.path_hook(*supported_loaders)]) andmetaPathFinder. Nocallbackfactory/hookinvokedbyanalysis;statementsreadassource/AST.
+- FileFinder.find_spec1597–1646 searchespackage/modulesuffixes/constructsspecs via_get_spec. ItCANroutesoarplus_runner;notmerelymetadata/namespaces. IntendedSTANDARDfilesystemroute alreadyrequiredbyC09, notnewunreviewedroutetoblankettrust.
+- ModuleidentityfrozenCPython_frozen_importlib_external; backingpublicsource3.12.11notseparatelypipversioned. Sourcehashisevidenceforimplementation,notclaimallfrozen/libpython/hostbytes/newtrustprofile.
+- Existingtest fixturetest_runner_reference.py138 hardcodesSAMEINCORRECT...<locals>.path_hook tuple, so76syntheticpasses didn'texerciseactualstandardidentity. Self-confirmingfixturegap,notrealPythonshouldchange.
+
+Classification / minimal honest remedy
+ProposeISS029 IMPLEMENTATION_DEFECT inapprovedC09/FR-O01standardplanned-loader/routingcriterion: allowlistliteralwronglyidentifiesintendedstandardclosure. Notenvironmentcorruption/newunreviewedthirdpartyhook/key/VCS/configrecipeissue orrequirementtoacceptarbitraryrouting. No newcontent/profilepolicy/installedruntimechangeneeded;exact7482dfprofileunchanged.
+
+NewnarrowFIXassignment:
+1.ActualsemanticregressionFIRSTfromsys.path_hooksstandardcallableidentities inisolatedstdlibfixtureharness(metadataONLY,nocallback/SDK/productexecution): passrealstandardrouteintofrozencomponentfixture/expectadmission;oldhelperrejectsunknown_import_routing. Independentlyassertexactknownqualname/module soexpectedNOTcopiedfromhelperallowlist.
+2.ReplaceONEwrongpath-hookidentityliteralwithsource-supportedFileFinder.path_hook.<locals>.path_hook_for_FileFinder;NOTaddold+newwildcards/anyFileFinder/disablecheck/deriveallowlistfromlivehooks.
+3.Correctsyntheticfactoryrouteusingindependentstdlibidentityinsteadofrepeatinghelperconstant,retainunknownroute/ambiguity/preloaded/cache/path/profile/originnegativecases+all76nodes,newworkspaceONLY. No installedpackage/.pth/interpreter/manifest/pilot/legacychanges.
+4.Green/fullretainedmatrix/protectedhash/diffthenindependentacceptance. ActualONEstartupstillrequiresactualown-sessionnewattemptgate+separateexactassignment,neverretry248automatically. AnalysisNOTfix/startpermission.
+
+Closeout / limitations
+HEADf42d5f15a40bd0dbe1dc9e9b911bb71d29901d1e/indexempty/ONLYtrackedREADMEdirty,stash5dab7…/helperunchanged. No writes/workspaces/tests/pkg/source/config/Git/service/HTTP/model/eval/secretaccess.248closed/8080lastconfirmedDOWN;3000/8000preserved. Fullcurrentcomponent/origin/readinessNOTprovenbyidentityobservation,nopackagecorrectness/hostsecurityclaim. Existingusergatesnotblanketextraattemptauthorization. STOPafterANSWER.
+```
+
+Judgment: proposednarrowimplementationliteral/fixturecorrection withinapprovedC09, not contentpolicyorinstalledruntimechange. VerifyexactstdlibsourceidentityagainsthelperthenclassifyISS029; regressionfirstnewFIX250/noadditionalgenericapproval. Noactualnewserviceattempt/guardpassclaim.
+
+## Independent check / classification
+
+Admiralreadexactpublicstdlibnestedclosure1680–1695/helperallowedliteral/testfactoryliteral, verified9bde…sourcehash and observedexistingisolatedstdlibsys.path_hookscallablemetadata(correctqualname) withoutfactory/hookcallback/helperimport. Thisindependentlysupportswrongliteral/self-confirmingfixturediagnosis; worker'snormalcontextobservationsremainseparatefromfailed248childunrecordedtuples. ISS029IMPLEMENTATION_DEFECTwithinapprovedstandardfilesystemrouteC09, no newvendor/policy/profilechange.
+
+NewnarrowFIX250approvedscope: regressionfromindependentrealstdlibidentity→semanticoldhelperrejects; ONEhelperliteralreplace/factoryindependenttruth/retain76/newworkspace. Afterofflinegreen explicitnonmutatingnormalPython-Bupdatedstdlibhelper.verify_referencecomponentONLY permittedtovalidateactualcontextbeforeanotherstart—NOservice/pilot/SDK/runner/agent/preflight/key/network, no routing-denyfinder injected alteringcontext. Unexpectedfurtherrefusalreportedwithoutunscopedfix. ProductionallowlistNOTcomputedfromlivehooks, no wildcardold+newidentity. No actualnewstartupgate/attempt fromthisfix.

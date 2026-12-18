@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judgeModelOptions": {
+        "judgeModel": "openai/gemini-3.1-pro-preview",
+        "numSamples": 1
+      },
+      "rubrics": [
+        {
+          "rubricId": "respuesta_atiende_solicitud",
+          "rubricContent": {
+            "textProperty": "La respuesta atiende las instrucciones explícitas registradas del usuario y distingue claramente los límites o datos no disponibles."
+          },
+          "type": "FINAL_RESPONSE_QUALITY"
+        }
+      ]
+    },
+    "hallucinations_v1": {
+      "threshold": 0.9,
+      "judgeModelOptions": {
+        "judgeModel": "openai/gemini-3.1-pro-preview",
+        "numSamples": 1
+      },
+      "evaluateIntermediateNlResponses": false
+    }
+  }
+}

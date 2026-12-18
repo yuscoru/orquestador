@@ -1,0 +1,27 @@
+# ASK696-agentics-249 — ANALYZE precise real Python routing mismatch, NO service retry
+
+mode: ANALYZE READONLY.248closed terminal/ONEattempt exhausted/child1199907exit1/8080DOWN/front3000+API8000UP. NewISS029opened beforeclassification. T143source/offlineaccepted, actualstartuprefused internalunknown_import_routing; no fullcurrentcomponent/origin/readiness pass. No code/profile/pkg/allowlist/launcher/env/source/metadata change oractualretry fromthisASK.
+
+Question: WHICH exact sys.meta_path or sys.path_hooks route tuple(s) causes this deterministic realnormalinterpreter rejection, and is that due to route-ID representation/knownbenignmetadata-onlyhook/actuallyunreviewedimport-capablehook? Return concreteobservedtuple vsallowedset, responsiblepublicmodule/source path+line/hash/distributionversion, staticfind_spec/find_modulebehavior and smallest honest remedy. No genericrecipe/keysource/096/VCS review again; no broadalwaysallowroutes/version/guardskip proposal. No assumption unknown==unsafe or known==safe until codeevidence.
+
+## NEWexplicit diagnostic permission (readonly, not a service launch)
+
+You MAY run a bounded **normalexistingvenv Python -B metadata-only probe** to inspect actualnormalPython site/.pth +stdlib/approvedhelper import context. This is intentionallyNOT -I/-S/env-i (whichwoulderase relevantnormalrouting). NormalPython site/.pth are allowed to initialize ONLY as inapprovednormalstartup; noexecuteSDK/product/agent/pilot/runner/preflight/verify_reference/verify_post_import/run_agent. Allcodewrites/pycache disabled using-B/PYTHONDONTWRITEBYTECODE as248. No approvedkeyload/no .env/privateprocessenv/argv/rawlog/configbody/URL/hash/length output. No serviceHTTP/DB/provider/model/network.
+
+Use exactexisting `/tmp/sre-system-dev-venv/bin/python`,cwdrootAgentics, existinginheritance; normalstartup metadata only. Inmemory emulate onlynamedpilotSTDLIBheaderimports (argparse/asyncio/importlib/metadata/json/os/pathlib/sys) and importingalreadyapprovedstdlib-onlyrunner_reference ifneeded solely to call `_route`/`_context` or compare tuple data. **DoNOTcallactualverify_reference/component/preflight or importdev_pod top-level**. The diagnostic may temporarily put exactknownpilotdirectory atsys.path[0] to match normal script lookup; state this as diagnosticcontextemulation, NOT persistentPYTHONPATH/bypass/claimactualfailedchildtuplescaptured. No secretprovision required; route metadata must not dependon printingenv.
+
+Output ONLY safe module+qualname/type identity for meta/path/cachedimporterroutes, setdifferences, expectedpublicinterpreter/site identity ifneeded. No arbitrarysys.path/env/cachepath dump or moduleobjectrepr/closures/privateattributes/args. `_route`identity uses__module__/__qualname__orclassfallback—check whether routingisbenign butrepresentationmismatched (e.g instance-boundfunctionmetadata) ratherthan immediatelywhitelistingnewhook. Observebefore/afterhelperSTDLIBimports ifthatpinpointssource, no finder/hookcallbacks invoked forlookupjusttodiagnose.
+
+Ifnormalprobe would require an unknownprivatebootstrap/SDK import or writingfiles toreachcontext, stopandnameconstraint; no stagingahelperfile/workspace or keyread. A small inlinePythoncommandcanreturnboundedJSONsafeidentityfields; no newfilesinproductrepo. This probe is NOTanactualstartupattempt/serviceoperation and cannotclaim248childtuplewasrecordedretroactively; distinguish observedequivalentcontext from failedchildliteralunknowncode.
+
+## Targeted source review after concrete identity
+
+READONLY publicsource/metadata for identifiedroute implementation fromexactmodulefile/installeddistribution/knownstdlib; safenames/path/line/hash only, no rawURLs/privateconfigs/fullsource dump. Inspect relevantregistrationand methods toseeifitcanroute`soarplus_runner`oronlymetadata/namespaces/unrelatedstdlib. Check againstapproved7loaderSOURCEmetadata/270versions/boundarylimits; an unpinnednewhooksource cannotbecome trustedbyguess. Ifneedgenuinelynewpolicy/profilecontent approval versusimplementationrepresentationfix, saywhich andcite exactFR-O01/C09criterion. No newpolicy/byteprofile approval granted byanalysis.
+
+Youmayinspectnew248RESULT/FINALJSONknownsafeerrorfields (alreadyshowsunknown_import_routing), NOTrawstartup.logorprivatebody. No historicalkeysearch/oldrawlogs/hostconfig/env/delivery investigations. SafeHEAD/dirty/stash/service metadata allowedwithoutmutation. Preserve104legacy/stash5dab7/profile/270/closed236237239242245246248/rootREADME/frontAPI.
+
+## Required answer
+
+ANSWER249: exactobservedroute(s)/allowedsetmismatch, reproductioncontext/importstage, safeactualorigin+sourceevidence, sourcefunctionbehavior relevanttorunner, classificationproposal(implementationidentitybug vs legitimateunsupportedrouting/policychange), minimalfix/regression/protectionproposal ifsupported. Explicitlimitations (newprobe≠oldchildsnapshot/noactualcomponent/start/modelpass). No broaddiagnosticlaundrylist/anotherblanketapproval; focus concretefailedpredicate. No sourcewrites/helpers/tests/service/SDK/pilot/.pthRECONFIGURATION/privatekey/network/pkg/Git actions. Normal siteinitialization itself isdisclosedabove, NOTfalselyclaimed disabled.
+
+Oneboundedanalysisanswer thenSTOP/waitnewscope.248terminalclosed/no retry; anyfixornewstart requiresnewexactassignment andactualuseropspermissionforextrastart. Userisinformednewverifier—not evaluator—rejectedactualrouting; don'tconfusefixtureedgecaseswithinstallationcorruption.
